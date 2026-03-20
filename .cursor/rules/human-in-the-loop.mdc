@@ -1,0 +1,31 @@
+---
+description: When and how to use human-in-the-loop (HITL) in agent workflows; apply before merge, deploy, release, or applying security fixes.
+alwaysApply: false
+---
+
+# Human-in-the-Loop (HITL)
+
+Use **human-in-the-loop** when the workflow must **stop** and wait for explicit human approval before continuing (e.g. before merge, deploy, release, or applying security fixes).
+
+## When to use HITL
+
+- Before **merge or push** — Agent prepares PR and summary; human approves before merge/push.
+- Before **deploy or tag** — Agent prepares release package; human approves; then agent suggests tag/release notes (or you run deploy).
+- Before **applying security fixes** — Agent proposes patches; human reviews and approves which to apply.
+- Before **schema or config change** — Agent drafts migration or config; human approves before applying to production.
+
+## Pattern
+
+1. **Agent does work** — Plan, implement, verify, and prepare a **review package** (summary, what changed, risks).
+2. **Agent stops and asks** — Output a clear handoff: e.g. "Please review. Reply with: Approved / Request changes / Abort."
+3. **Human responds** — Approve, request changes, or abort.
+4. **Agent continues only if approved** — If approved, run post-approval steps. If "request changes," loop back. If "abort," stop.
+
+Never assume approval. If the human has not replied with an explicit approval phrase, treat as not approved.
+
+## Workflows in this repo
+
+- [release-with-approval](../../examples/agent-frameworks/release-with-approval.md) — Release with one approval gate; invoke `/release-with-approval`.
+- [idea-to-completion](../../examples/agent-frameworks/idea-to-completion.md) — Rough idea to completion with two HITL gates and a loop; invoke `/idea-to-completion`.
+- [agile-project-lifecycle](../../examples/agent-frameworks/agile-project-lifecycle.md) — Full agile lifecycle with requirements and iteration gates; invoke `/agile-project-lifecycle`.
+- [human-in-the-loop](../../examples/agent-frameworks/human-in-the-loop.md) — Pattern and examples.

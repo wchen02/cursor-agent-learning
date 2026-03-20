@@ -1,0 +1,32 @@
+---
+description: TypeScript and JavaScript patterns for this project
+globs: "**/*.ts,**/*.tsx,**/*.js,**/*.jsx"
+alwaysApply: false
+---
+
+# TypeScript / JavaScript Patterns
+
+Apply when working with `.ts`, `.tsx`, `.js`, or `.jsx` files.
+
+## Style
+
+- Use `const` and avoid `var`.
+- Prefer `interface` for object shapes; use `type` for unions/aliases.
+- Use optional chaining (`?.`) and nullish coalescing (`??`) where they simplify code.
+
+## Error handling
+
+```typescript
+// Prefer: explicit handling and rethrow with cause
+try {
+  await doSomething();
+} catch (e) {
+  logger.error('Failed to do something', { error: e });
+  throw new AppError('Unable to complete', { cause: e });
+}
+```
+
+## Async
+
+- Prefer `async/await` over raw Promises.
+- Handle rejections in async callbacks (e.g. in `useEffect` or event handlers).

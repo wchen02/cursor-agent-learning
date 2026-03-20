@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "hooks": {
+    "afterFileEdit": [
+      {
+        "command": ".cursor/hooks/example-after-edit.sh"
+      }
+    ],
+    "sessionStart": [
+      {
+        "command": ".cursor/hooks/example-session-start.sh"
+      }
+    ]
+  }
+}

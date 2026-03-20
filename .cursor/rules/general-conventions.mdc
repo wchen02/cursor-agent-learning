@@ -1,0 +1,26 @@
+---
+description: General coding conventions and project context for the vibe-coding learning project
+alwaysApply: true
+---
+
+# General Conventions
+
+This is a **learning project** for Cursor rules, skills, subagents, and hooks. Examples are meant to be read and modified.
+
+## Project context
+
+- Documentation lives in `docs/`. Use it when explaining concepts.
+- Example configs are in `.cursor/` (rules, skills, agents, hooks).
+- Prefer clarity and teachability over production hardening in examples.
+
+## Code style
+
+- Use clear names and short functions so examples stay readable.
+- Add brief comments when a pattern is non-obvious (for learning).
+- Prefer existing project patterns when adding new examples.
+
+## When editing examples
+
+- Keep example rules under ~50 lines; link to `docs/` for long content.
+- In skills, keep steps actionable and in order.
+- In subagents, keep the `description` specific so the agent knows when to delegate.

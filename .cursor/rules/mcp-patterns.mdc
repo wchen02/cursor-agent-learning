@@ -1,0 +1,38 @@
+---
+description: MCP (Model Context Protocol) usage for agent-framework MCP examples. When to use MCP, check tool schema, server setup, and hooks for audit/gate. Apply when running MCP workflows or editing MCP examples.
+alwaysApply: false
+---
+
+# MCP Patterns (for MCP examples)
+
+Use this rule when working with **MCP examples** or when the user asks for implementation using **MCP** for docs/APIs. Non-MCP examples do not use this rule.
+
+## When to use MCP
+
+- User wants to implement something using **current library/API docs** (e.g. React, Stripe, Prisma) and MCP is available.
+- User invokes **`/mcp-docs-and-implement`** or **`/agile-project-lifecycle-mcp`** or asks to "use MCP for docs".
+- Project depends on external APIs or libraries and you want up-to-date references without pasting docs.
+
+## Check tool schema first
+
+Before calling any MCP tool, read the tool’s descriptor/schema (e.g. under `mcps/<server>/tools/<tool>.json`) so you use correct parameters and required fields. Do not guess.
+
+## MCP server setup (this repo)
+
+- **Example server:** [examples/mcp-servers/project-docs/](../../examples/mcp-servers/project-docs/) — stdio server with `get_docs(topic)`, `list_doc_topics`, `list_example_scripts` (scripts README; read-only), and resource `project:///schema`.
+- **Config:** Copy [.cursor/mcp.json.example](../../.cursor/mcp.json.example) to `.cursor/mcp.json` (or merge the `project-docs` entry). Run `npm install` in `examples/mcp-servers/project-docs/`, then restart Cursor.
+- **Full setup:** [examples/mcp-servers/README.md](../../examples/mcp-servers/README.md).
+
+## MCP hooks (audit and gate)
+
+For MCP examples that need to **audit** or **gate** MCP tool calls:
+
+- **Audit script:** [.cursor/hooks/advanced/mcp-audit.sh](../../.cursor/hooks/advanced/mcp-audit.sh) — logs each MCP call to `mcp-audit.log`; exit 0 (allow).
+- **Example config:** [.cursor/hooks/examples/mcp-hooks.example.json](../../.cursor/hooks/examples/mcp-hooks.example.json) — copy `beforeMCPExecution` / `afterMCPExecution` entries into `.cursor/hooks.json`.
+- To **block** a tool: in a custom script, exit 2 (and optionally output `{"permission": "deny"}` to stderr). See [examples/agent-frameworks/mcp-hooks-audit.md](../../examples/agent-frameworks/mcp-hooks-audit.md).
+
+## MCP skills and workflows
+
+- **`/mcp-docs-and-implement`** — [.cursor/skills/mcp-docs-and-implement/SKILL.md](../../.cursor/skills/mcp-docs-and-implement/SKILL.md). Fetch docs via MCP → plan → implement.
+- **`/agile-project-lifecycle-mcp`** — [.cursor/skills/agile-project-lifecycle-mcp/SKILL.md](../../.cursor/skills/agile-project-lifecycle-mcp/SKILL.md). Full agile lifecycle with MCP at discovery and develop.
+- **Written workflows:** [mcp-docs-and-implement](../../examples/agent-frameworks/mcp-docs-and-implement.md), [mcp-hooks-audit](../../examples/agent-frameworks/mcp-hooks-audit.md), [agile-project-lifecycle-mcp](../../examples/agent-frameworks/agile-project-lifecycle-mcp.md).

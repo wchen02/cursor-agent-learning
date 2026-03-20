@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "_comment": "Copy relevant 'hooks' entry into your .cursor/hooks.json. Prompt-based hooks use an LLM to evaluate the action.",
+  "hooks": {
+    "beforeShellExecution": [
+      {
+        "type": "prompt",
+        "prompt": "Does this command look safe? Only allow read-only operations (e.g. ls, cat, grep, pwd). Deny if it modifies files outside the project, installs packages, runs remote scripts (curl | bash), or deletes data.",
+        "timeout": 10
+      }
+    ]
+  }
+}

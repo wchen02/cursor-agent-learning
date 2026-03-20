@@ -1,0 +1,16 @@
+---
+description: API and route conventions; use shared request/response and error-handling patterns
+globs: "**/api/**/*.ts,**/routes/**/*.ts,**/api/**/*.js,**/routes/**/*.js"
+alwaysApply: false
+---
+
+# API Conventions
+
+When adding or editing API routes:
+
+- Use the pattern in **@examples/api-route-template.ts** for request validation, error handling, and response shape.
+- Export types from schemas; use the project's schema/validation library (e.g. zod) for runtime validation.
+- Never log full request bodies (they may contain secrets); log only identifiers or safe metadata.
+- Return consistent error shapes: `{ error: string, details?: unknown }` with appropriate status codes (400 validation, 401/403 auth, 404 not found, 500 server error).
+
+Reference the template file for the exact structure; adapt to the stack in use (Express, Next.js route handlers, etc.).

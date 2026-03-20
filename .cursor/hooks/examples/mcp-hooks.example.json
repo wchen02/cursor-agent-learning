@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "_comment": "Copy relevant 'hooks' entries into your .cursor/hooks.json to audit or gate MCP tool use. See examples/agent-frameworks/mcp-hooks-audit.md.",
+  "hooks": {
+    "beforeMCPExecution": [
+      {
+        "command": ".cursor/hooks/advanced/mcp-audit.sh",
+        "timeout": 5
+      }
+    ],
+    "afterMCPExecution": [
+      {
+        "command": ".cursor/hooks/advanced/mcp-audit.sh",
+        "timeout": 5
+      }
+    ]
+  }
+}

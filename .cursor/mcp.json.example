@@ -1,0 +1,10 @@
+{
+  "_comment": "Copy to .cursor/mcp.json or merge into your Cursor MCP config. Restart Cursor after changing MCP servers.",
+  "mcpServers": {
+    "project-docs": {
+      "command": "node",
+      "args": ["examples/mcp-servers/project-docs/src/index.js"],
+      "env": {}
+    }
+  }
+}

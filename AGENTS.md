@@ -4,7 +4,7 @@ This repo is a **vibe coding learning project**. It demonstrates Cursor rules, s
 
 ## For the agent
 
-- **Documentation:** Explain concepts using `docs/VIBE-CODING-GUIDE.md` and `docs/QUICK-REFERENCE.md` when the user asks how things work. Prefer linking to existing docs over pasting long lists.
+- **Documentation:** Explain concepts using `docs/VIBE-CODING-GUIDE.md` and `docs/QUICK-REFERENCE.md` when the user asks how things work. Prefer linking to existing docs over pasting long lists. For **official** Cursor product documentation (rules, skills, hooks, MCP, changelog), use `docs/CURSOR-OFFICIAL-DOCS.md` and the linked [cursor.com/docs](https://cursor.com/docs/) pages.
 - **Examples:** The `.cursor/` directory contains example rules, skills, agents, and hooks. When suggesting changes, keep examples clear and educational.
 - **Scope:** Prefer teaching and clarity over production hardening in this project.
 

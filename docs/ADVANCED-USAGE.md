@@ -217,4 +217,4 @@ See [TIPS-AND-TRICKS.md](TIPS-AND-TRICKS.md) for when MCP helps and subagent inh
 | **Tools / shell / MCP `list_example_scripts`** | **`examples/agent-frameworks/tools-and-shell-calling.md`**, **`examples/scripts/`** |
 | **Project vibe master (split state)** | [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11 · [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md) · skill `project-vibe-master-workflow/` |
 
-See [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax and [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md) for core concepts.
+See [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax and [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md) for core concepts. For **official** Cursor behavior and up-to-date URLs, use [CURSOR-OFFICIAL-DOCS.md](CURSOR-OFFICIAL-DOCS.md).

@@ -34,7 +34,7 @@ This guide explains how to use **rules**, **skills**, **subagents**, **AGENTS.md
 
 **What they are:** Reusable, step-by-step workflows. More detailed than rules and **invoked on demand** (not auto-injected into every chat).
 
-**Where they live:** `.cursor/skills/your-skill-name/SKILL.md` (and optional `reference.md`, `examples.md`, `scripts/`).
+**Where they live:** `.cursor/skills/your-skill-name/SKILL.md` or `.agents/skills/your-skill-name/SKILL.md` (project); `~/.cursor/skills/` (user). Cursor also loads `.claude/skills/` and `.codex/skills/` for compatibility. Optional `reference.md`, `examples.md`, `scripts/`.
 
 **How to use them:**
 
@@ -169,10 +169,15 @@ Start small (e.g. one rule + one skill), then add more as you see repeated mista
 
 ## 9. Further reading
 
-- [Cursor Rules](https://cursor.com/docs/rules)
-- [Cursor Skills / Commands](https://cursor.com/docs/agent/chat/commands)
+- **[Official Cursor documentation (index + changelog)](CURSOR-OFFICIAL-DOCS.md)** — canonical links and how to stay up to date.
+- [Cursor documentation hub](https://cursor.com/docs/)
+- [Cursor Rules](https://cursor.com/docs/rules) (includes **AGENTS.md**)
+- [Cursor Skills](https://cursor.com/docs/skills) · [Skills in Agent chat](https://cursor.com/docs/agent/chat/commands)
 - [Cursor Subagents](https://cursor.com/docs/agent/subagents)
 - [Cursor Hooks](https://cursor.com/docs/hooks)
+- [Model Context Protocol (MCP)](https://cursor.com/docs/context/mcp)
+- [Cursor Agent overview](https://cursor.com/docs/agent/overview) · [Plan Mode](https://cursor.com/docs/agent/plan-mode)
+- [Changelog](https://www.cursor.com/changelog) · [Doc sitemap (`llms.txt`)](https://cursor.com/llms.txt)
 - [Quick Reference](QUICK-REFERENCE.md) (paths and syntax in this repo)
 - [Exercises](EXERCISES.md) (hands-on tasks so learning sticks)
 - [Learning schedule](LEARNING-SCHEDULE.md) (day-by-day map to exercise numbers)

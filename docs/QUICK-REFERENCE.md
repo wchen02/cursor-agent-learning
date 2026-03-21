@@ -9,7 +9,7 @@ Paths, syntax, and hook events in one place.
 | What | Project | User (global) |
 |------|---------|----------------|
 | **Rules** | `.cursor/rules/*.mdc` or `*.md` | (User rules in Cursor Settings) |
-| **Skills** | `.cursor/skills/<name>/SKILL.md` | `~/.cursor/skills/<name>/SKILL.md` |
+| **Skills** | `.cursor/skills/<name>/SKILL.md` or `.agents/skills/<name>/SKILL.md` | `~/.cursor/skills/<name>/SKILL.md` (also `.claude/` / `.codex/` paths for compatibility) |
 | **Subagents** | `.cursor/agents/<name>.md` | `~/.cursor/agents/<name>.md` |
 | **Hooks config** | `.cursor/hooks.json` | `~/.cursor/hooks.json` |
 | **Hook scripts** | `.cursor/hooks/*.sh` (or any executable) | `~/.cursor/hooks/*.sh` |
@@ -158,6 +158,7 @@ is_background: false
 
 ## Links
 
+- **[Official Cursor documentation](CURSOR-OFFICIAL-DOCS.md)** — hub, rules, skills, subagents, hooks, MCP, changelog.
 - [Full guide](VIBE-CODING-GUIDE.md)
 - [Advanced usage](ADVANCED-USAGE.md)
 - [Agent framework examples](AGENT-FRAMEWORK-EXAMPLES.md)
@@ -167,7 +168,9 @@ is_background: false
 - [Tips and tricks](TIPS-AND-TRICKS.md)
 - [Troubleshooting](TROUBLESHOOTING.md)
 - [Cross-agent comparison](CROSS-AGENT-COMPARISON.md) (Cursor vs Claude, Windsurf, Copilot)
+- [Cursor docs hub](https://cursor.com/docs/)
 - [Cursor Rules](https://cursor.com/docs/rules)
-- [Cursor Skills](https://cursor.com/docs/agent/chat/commands)
+- [Cursor Skills](https://cursor.com/docs/skills) · [Skills in chat](https://cursor.com/docs/agent/chat/commands)
 - [Cursor Subagents](https://cursor.com/docs/agent/subagents)
 - [Cursor Hooks](https://cursor.com/docs/hooks)
+- [MCP](https://cursor.com/docs/context/mcp)

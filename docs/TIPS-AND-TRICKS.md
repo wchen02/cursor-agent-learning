@@ -148,7 +148,7 @@ The agent will skip these when using @codebase or when gathering context. Use fo
 - **Hooks:** You can gate MCP usage with `beforeMCPExecution` / `afterMCPExecution` hooks (e.g. audit or block certain tools).
 - **Subagents:** Subagents inherit MCP tools from the parent; they can use them in their context.
 
-For setup and server list, see [Cursor’s MCP docs](https://cursor.com/docs/context/model-context-protocol). **In this repo:** a working example MCP server (**project-docs**) and config live in [examples/mcp-servers/](../examples/mcp-servers/) and [.cursor/mcp.json.example](../.cursor/mcp.json.example). Copy the example to `.cursor/mcp.json` and run `npm install` in `examples/mcp-servers/project-docs/` to use it with the MCP framework examples.
+For setup and server list, see [Cursor’s MCP documentation](https://cursor.com/docs/context/mcp). **In this repo:** a working example MCP server (**project-docs**) and config live in [examples/mcp-servers/](../examples/mcp-servers/) and [.cursor/mcp.json.example](../.cursor/mcp.json.example). Copy the example to `.cursor/mcp.json` and run `npm install` in `examples/mcp-servers/project-docs/` to use it with the MCP framework examples.
 
 **Workflows:** Use **`/mcp-docs-and-implement`** or **`/agile-project-lifecycle-mcp`**, rule **`@mcp-patterns`**, and optional **mcp-docs-helper** subagent; see [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) (section 8).
 

@@ -68,4 +68,4 @@ To add a second server (e.g. a small “API schema” server):
 2. Add an entry to `.cursor/mcp.json` (or `mcp.json.example`) under `mcpServers`.
 3. Document it in this README.
 
-See [Cursor MCP docs](https://cursor.com/docs/mcp) and [Model Context Protocol](https://modelcontextprotocol.io) for server and client behavior.
+See [Cursor MCP documentation](https://cursor.com/docs/context/mcp) ([alternate URL](https://cursor.com/docs/mcp)) and [Model Context Protocol](https://modelcontextprotocol.io) for server and client behavior.

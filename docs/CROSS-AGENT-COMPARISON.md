@@ -158,9 +158,13 @@ Details and paths are below.
 ## 11. References
 
 - [AGENTS.md / codingagents.md](https://codingagents.md/formats/agents-md/) — Format and supported agents  
-- [Cursor Rules](https://cursor.com/docs/rules) — Cursor rules  
+- [Official Cursor documentation (index in this repo)](CURSOR-OFFICIAL-DOCS.md) — Hub, changelog, rules, skills, subagents, hooks, MCP  
+- [Cursor documentation hub](https://cursor.com/docs/)  
+- [Cursor Rules](https://cursor.com/docs/rules) — Rules and AGENTS.md  
+- [Cursor Skills](https://cursor.com/docs/skills) · [Skills in chat](https://cursor.com/docs/agent/chat/commands)  
 - [Cursor Subagents](https://cursor.com/docs/agent/subagents) — Cursor subagents  
 - [Cursor Hooks](https://cursor.com/docs/hooks) — Cursor hooks  
+- [MCP](https://cursor.com/docs/context/mcp)  
 - Claude Code: CLAUDE.md and .claude/rules (see [Anthropic / Claude Code docs](https://docs.anthropic.com) or community guides)  
 - Windsurf: [Windsurf docs](https://docs.codeium.com/windsurf) — .windsurfrules and Cascade  
 - GitHub: [Copilot custom instructions](https://docs.github.com/en/copilot/customizing-copilot/adding-instructions-for-github-copilot) — .github/copilot-instructions.md  

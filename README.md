@@ -23,7 +23,7 @@ A hands-on project to learn **Cursor’s agent customization**: rules, skills, s
 | **`AGENTS.md`** | Root-level agent instructions; **`frontend/AGENTS.md`** = nested example |
 | **`examples/`** | **[examples/README.md](examples/README.md)** — categorized index: code templates, framework runbooks, shell demos, MCP sample server; **`examples/agent-frameworks/`** groups workflows by theme (delivery, lifecycle, context on disk, MCP/shell) |
 
-**Documentation index:** [docs/README.md](docs/README.md).
+**Documentation index:** [docs/README.md](docs/README.md). **Official Cursor docs (links + how to stay current):** [docs/CURSOR-OFFICIAL-DOCS.md](docs/CURSOR-OFFICIAL-DOCS.md).
 
 ## Quick start
 

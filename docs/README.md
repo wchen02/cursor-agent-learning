@@ -1,5 +1,6 @@
 # Documentation
 
+- **[CURSOR-OFFICIAL-DOCS.md](CURSOR-OFFICIAL-DOCS.md)** — Links to **official** [Cursor documentation](https://cursor.com/docs/) (rules, skills, subagents, hooks, MCP, changelog, sitemap). Use this to stay aligned with the product.
 - **[VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md)** — Full guide: rules, skills, subagents, AGENTS.md, hooks, and how they fit together.
 - **[ADVANCED-USAGE.md](ADVANCED-USAGE.md)** — Advanced patterns: rule file refs, progressive disclosure in skills, readonly/orchestrator subagents, blocking and audit hooks, nested AGENTS.md.
 - **[AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md)** — Repeatable workflows (skills + subagents + gates); [summary table](AGENT-FRAMEWORK-EXAMPLES.md#summary-table). Runbook files: [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md).

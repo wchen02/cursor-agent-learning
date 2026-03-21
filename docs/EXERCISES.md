@@ -2,7 +2,7 @@
 
 Hands-on exercises to reinforce rules, skills, subagents, AGENTS.md, hooks, and agent frameworks. Do them in order if you're new; otherwise pick by topic.
 
-**Before you start:** Open this project in Cursor and skim [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md). Use [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax.
+**Before you start:** Open this project in Cursor and skim [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md). Use [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax. For **official** Cursor product docs, see [CURSOR-OFFICIAL-DOCS.md](CURSOR-OFFICIAL-DOCS.md).
 
 **Day-by-day plan:** [LEARNING-SCHEDULE.md](LEARNING-SCHEDULE.md) — maps each day to exercise **numbers** (14-day, 10-day intensive, optional **15–20**). **Step-by-step instructions** for each exercise are the numbered sections below in this file.
 

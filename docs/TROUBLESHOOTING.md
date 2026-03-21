@@ -100,4 +100,5 @@ Quick fixes for when rules, skills, subagents, or hooks don’t behave as expect
 - [QUICK-REFERENCE.md](QUICK-REFERENCE.md) — Paths, frontmatter, hook events.
 - [TIPS-AND-TRICKS.md](TIPS-AND-TRICKS.md) — Context, @-mentions, precedence, safety.
 - [VERIFICATION.md](VERIFICATION.md) — Step-by-step checks that rules, skills, hooks, and frameworks work.
-- [Cursor Rules](https://cursor.com/docs/rules) / [Cursor Hooks](https://cursor.com/docs/hooks) / [Cursor Subagents](https://cursor.com/docs/agent/subagents) — Official docs.
+- [CURSOR-OFFICIAL-DOCS.md](CURSOR-OFFICIAL-DOCS.md) — Index of official Cursor documentation (hub, changelog, rules, skills, hooks, subagents, MCP).  
+- [Cursor Rules](https://cursor.com/docs/rules) / [Cursor Hooks](https://cursor.com/docs/hooks) / [Cursor Subagents](https://cursor.com/docs/agent/subagents) / [MCP](https://cursor.com/docs/context/mcp) — Official docs.

@@ -21,7 +21,7 @@ A hands-on project to learn **Cursor’s agent customization**: rules, skills, s
 | **`.cursor/agents/`** | Example subagents (specialized agents the main agent can call) |
 | **`.cursor/hooks.json`** + **`.cursor/hooks/`** | Example hooks; **`.cursor/hooks/advanced/`** for audit and block-risky-shell |
 | **`AGENTS.md`** | Root-level agent instructions; **`frontend/AGENTS.md`** = nested example |
-| **`examples/`** | Referenced by rules (e.g. `api-route-template.ts`); **`examples/agent-frameworks/`** = workflow docs for each framework; **`examples/scripts/`** = safe shell demos for `/tool-script-calling` |
+| **`examples/`** | **[examples/README.md](examples/README.md)** — categorized index: code templates, framework runbooks, shell demos, MCP sample server; **`examples/agent-frameworks/`** groups workflows by theme (delivery, lifecycle, context on disk, MCP/shell) |
 
 ## Quick start
 
@@ -30,8 +30,8 @@ A hands-on project to learn **Cursor’s agent customization**: rules, skills, s
 3. **Try the examples**:
    - In Agent chat: mention `@general-conventions` or `@typescript-patterns`, or type `/deploy-checklist`, `/code-review`.
    - Ask: “Use the verifier subagent to check the last change” or “Run the debugger subagent on this error.”
-   - Agent frameworks: `/feature-development`, `/bugfix-and-verify`, **`/release-with-approval`**, **`/idea-to-completion`**, or **`/agile-project-lifecycle`** (full agile lifecycle: requirements → unit/integration/e2e → feedback loop + HITL; see [AGENT-FRAMEWORK-EXAMPLES](docs/AGENT-FRAMEWORK-EXAMPLES.md)).
-   - Try advanced: `@api-conventions`, `/security-audit`, `/planner` (then implement), **`/tool-script-calling`** (shell + hooks + MCP script discovery), **`/local-file-memory`** (persist notes in a repo Markdown file across chats), **`/project-vibe-master-workflow`** (copy `.cursor/skills/project-vibe-master-workflow/initial-state/` → `.cursor/project-vibe-master/`; optional practice dumps in that skill’s `data/`), or enable `.cursor/hooks/advanced/` (see [ADVANCED-USAGE](docs/ADVANCED-USAGE.md)).
+   - Agent frameworks: `/feature-development`, `/bugfix-and-verify`, **`/research-plan-implement`** (research first), **`/release-with-approval`**, **`/idea-to-completion`**, or **`/agile-project-lifecycle`** (full agile lifecycle: requirements → unit/integration/e2e → feedback loop + HITL; see [AGENT-FRAMEWORK-EXAMPLES](docs/AGENT-FRAMEWORK-EXAMPLES.md)).
+   - Try advanced: `@api-conventions`, `/security-audit`, `/planner` (then implement), **`/mcp-docs-and-implement`** / **`/agile-project-lifecycle-mcp`** (with MCP configured), **`/tool-script-calling`** (shell + hooks + MCP script discovery), **`/local-file-memory`** (persist notes in a repo Markdown file across chats), **`/project-vibe-master-workflow`** (copy `.cursor/skills/project-vibe-master-workflow/initial-state/` → `.cursor/project-vibe-master/`; optional practice dumps in that skill’s `data/`), or enable `.cursor/hooks/advanced/` (see [ADVANCED-USAGE](docs/ADVANCED-USAGE.md)).
    - Edit a file and see the example hook behavior (if hooks are enabled).
 4. **Do the exercises**: [docs/EXERCISES.md](docs/EXERCISES.md) — hands-on tasks for rules, skills, subagents, hooks, and frameworks.
 5. **Use the cheat sheet**: [docs/QUICK-REFERENCE.md](docs/QUICK-REFERENCE.md). **Advanced patterns**: [docs/ADVANCED-USAGE.md](docs/ADVANCED-USAGE.md).

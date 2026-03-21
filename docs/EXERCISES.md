@@ -6,7 +6,7 @@ Hands-on exercises to reinforce rules, skills, subagents, AGENTS.md, hooks, and 
 
 **Day-by-day plan:** [LEARNING-SCHEDULE.md](LEARNING-SCHEDULE.md) — 14-day pace, 10-day intensive, optional MCP days **15–17**, optional tools/shell **18**, optional **19** (local file memory), optional full-stack **20** (`/project-vibe-master-workflow`).
 
-**Framework index (matches repo examples):** [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md). Long-form overview: [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md).
+**Examples index:** [examples/README.md](../examples/README.md) (all categories). **Framework runbooks:** [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md). Long-form overview: [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md).
 
 ---
 
@@ -351,7 +351,7 @@ After the exercises, you should be able to:
 - [ ] Invoke a subagent with `/agent-name` and create a custom subagent in `.cursor/agents/`.
 - [ ] Edit AGENTS.md and see the agent use the new instruction.
 - [ ] Confirm a hook runs (e.g. after file edit or session start) and add an audit hook.
-- [ ] Run at least one full framework (feature-development, idea-to-completion, or bugfix-and-verify) and respond at the human gates.
+- [ ] Run at least one full framework end-to-end (e.g. `/feature-development`, `/bugfix-and-verify`, or `/idea-to-completion`). For frameworks **with** HITL gates, respond at each gate; `/feature-development` and `/bugfix-and-verify` run continuously without approval gates (see §10 above).
 - [ ] Run release-with-approval and reply Approved / Request changes at the gate.
 - [ ] Run agile-project-lifecycle for one slice and use Feedback then Complete at Gate 2.
 - [ ] Run `/research-plan-implement` on a small exploratory task and confirm research precedes the plan.

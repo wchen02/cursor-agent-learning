@@ -1,5 +1,7 @@
 # Example scripts (agent / hook exercises)
 
+**Index:** [examples/README.md](../README.md) (this folder = shell demos).
+
 Small **read-only** scripts the agent can run via the **shell tool** to practice **tool/script calling** without touching production systems.
 
 | Script | What it does |

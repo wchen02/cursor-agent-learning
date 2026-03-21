@@ -63,7 +63,7 @@ Use if you have **~60–120 min/day** and want to finish core content (exercises
 | **7** | **11** — release-with-approval |
 | **8** | **12** — agile lifecycle one slice |
 | **9** | **13**, **14** — research-plan-implement + security-audit |
-| **10** | Catch-up, **Self-check checklist** in EXERCISES.md, or start optional **15** / **18** / **19** (memory) / **20** (vibe master) |
+| **10** | Catch-up, **Self-check checklist** in EXERCISES.md, or start optional **15–17** (MCP), **18** (tools/shell), **19** (memory), **20** (vibe master) |
 
 ---
 
@@ -81,4 +81,4 @@ Use if you have **~60–120 min/day** and want to finish core content (exercises
 | 19 | Local file memory — Markdown persistence across chats (optional) |
 | 20 | Project vibe master — full-stack orchestration; copy skill `initial-state/` → `.cursor/project-vibe-master/`; optional practice artifacts in skill `data/` |
 
-For framework write-ups, see [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md).
+For all example categories, see [examples/README.md](../examples/README.md). Framework runbooks by theme: [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md).

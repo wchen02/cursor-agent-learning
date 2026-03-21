@@ -4,6 +4,8 @@ How to verify that rules, skills, subagents, hooks, and frameworks are working a
 
 **Quick start:** Run the [Quick Smoke Tests](#quick-smoke-tests) below to verify basic functionality. Then use the [Component-Specific Tests](#component-specific-tests) for deeper verification.
 
+**Where examples live:** [examples/README.md](../examples/README.md) (templates, scripts, MCP server, framework docs).
+
 ---
 
 ## Quick Smoke Tests
@@ -160,10 +162,9 @@ Run these in a new Agent chat to verify core functionality:
 
 #### Test 1: Feature Development
 1. Type `/feature-development` and say: "Add a utility function that formats a date as YYYY-MM-DD."
-2. **Verify:** 
-   - Agent stops at plan approval (Gate 1).
-   - After approval, implements and verifies.
-   - Verifier confirms it works.
+2. **Verify:**
+   - Agent runs **planner** (plan only, no code), then **implements** from the plan, then **verifier** — in one flow unless you asked for “plan only” (see `.cursor/skills/feature-development/SKILL.md`). This skill has **no** human approval gates (unlike `/idea-to-completion`, `/release-with-approval`, or `/agile-project-lifecycle`).
+   - Verifier confirms the outcome or reports gaps.
 
 **Reference:** [EXERCISES.md](EXERCISES.md) § 10, [examples/agent-frameworks/feature-development.md](../examples/agent-frameworks/feature-development.md).
 
@@ -241,7 +242,7 @@ Use the **Self-check checklist** in [EXERCISES.md](EXERCISES.md) § "Self-check 
 - [ ] Invoke a subagent with `/agent-name` and create a custom subagent.
 - [ ] Edit AGENTS.md and see the agent use the new instruction.
 - [ ] Confirm a hook runs and add an audit hook.
-- [ ] Run at least one full framework and respond at human gates.
+- [ ] Run at least one full framework end-to-end; for workflows with HITL gates (`/idea-to-completion`, `/release-with-approval`, `/agile-project-lifecycle`, etc.), respond at each gate as prompted.
 - [ ] Run release-with-approval and reply at the gate.
 - [ ] Run agile-project-lifecycle for one slice and use Feedback/Complete at Gate 2.
 - [ ] Run `/research-plan-implement` and confirm research precedes plan.

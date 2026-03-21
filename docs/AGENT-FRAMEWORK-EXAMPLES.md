@@ -4,6 +4,17 @@ An **agent framework** here means a **repeatable workflow** that combines rules,
 
 These examples live in this repo so you can run them and adapt them to your projects.
 
+**Browse by category (paths):** [examples/README.md](../examples/README.md) lists every example folder; [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md) groups framework markdown by **core delivery**, **human gates & lifecycle**, **context on disk**, and **MCP / hooks / shell**.
+
+| Theme | Sections in *this* doc |
+|-------|-------------------------|
+| Core delivery (feature, bugfix, research, security) | §1–4 |
+| Human gates & product lifecycle | §5–7 |
+| MCP-involved (docs, hooks, agile + MCP) | §8 |
+| Shell vs hooks vs MCP tools | §9 |
+| Local Markdown memory | §10 |
+| Full stack + split state (project vibe master) | §11 |
+
 ---
 
 ## 1. Feature development framework

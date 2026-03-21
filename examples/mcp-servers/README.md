@@ -1,5 +1,7 @@
 # MCP server examples
 
+**Index:** [examples/README.md](../README.md) (this folder = sample MCP servers).
+
 This folder contains **working MCP (Model Context Protocol) servers** you can use with the agent-framework MCP examples ([mcp-docs-and-implement](../agent-frameworks/mcp-docs-and-implement.md), [mcp-hooks-audit](../agent-frameworks/mcp-hooks-audit.md), [agile-project-lifecycle-mcp](../agent-frameworks/agile-project-lifecycle-mcp.md)).
 
 ## project-docs

@@ -1,6 +1,6 @@
 # Advanced Usage: Patterns and Examples
 
-This doc covers advanced patterns for rules, skills, subagents, hooks, and context. All examples live in this repo so you can run and modify them.
+This doc covers advanced patterns for rules, skills, subagents, hooks, and context. All examples live in this repo so you can run and modify them. **Categorized index:** [examples/README.md](../examples/README.md).
 
 ---
 

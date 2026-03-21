@@ -70,7 +70,7 @@ Hands-on exercises to reinforce rules, skills, subagents, AGENTS.md, hooks, and 
 
 **Verify:** The agent's behavior aligns with the instruction you added (you may need to ask a couple of times or reference "per AGENTS.md").
 
-**Hint:** Nested AGENTS.md in subdirectories override or extend root instructions when working in that directory. Try adding `frontend/AGENTS.md` with one line and work on a file under `frontend/`.
+**Hint:** Nested AGENTS.md in subdirectories override or extend root instructions when working in that directory. This repo includes [frontend/AGENTS.md](../frontend/AGENTS.md); edit it or open [frontend/README.md](../frontend/README.md) in Agent chat with a task to see nested instructions merge with root `AGENTS.md`.
 
 ---
 

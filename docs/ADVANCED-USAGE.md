@@ -173,7 +173,9 @@ For command hooks you can restrict when they run:
 
 Cursor supports **nested** `AGENTS.md`: put one in any subdirectory. When the agent works on files under that directory, it gets that directory’s AGENTS.md (and ancestors). More specific paths override; instructions are merged.
 
-**Example:** `frontend/AGENTS.md` might say “This is the React app. Use the component pattern from `components/README.md`. Run tests with `npm run test:frontend`.” When you’re in `frontend/`, the agent gets both root `AGENTS.md` and `frontend/AGENTS.md`.
+**In this repo:** See [frontend/AGENTS.md](../frontend/AGENTS.md) for a minimal nested example (merged with root `AGENTS.md` when you work under `frontend/`).
+
+**Typical larger projects:** A `frontend/AGENTS.md` might say “This is the React app. Use the component pattern from `components/README.md`. Run tests with `npm run test:frontend`.” The agent then gets both root `AGENTS.md` and `frontend/AGENTS.md`.
 
 ---
 

@@ -52,6 +52,18 @@ Use `@rule-name` to manually invoke a rule.
 
 Use `/skill-name` or `@skill-name` to invoke a skill.
 
+### Subagents (this repo)
+
+| Subagent | Description |
+|----------|-------------|
+| `planner` | Technical plans and task breakdowns (readonly) |
+| `verifier` | Validates that completed work is functional |
+| `debugger` | Root cause and minimal fix suggestions for errors and test failures |
+| `security-auditor` | Security-focused review (readonly) |
+| `mcp-docs-helper` | Fetches and summarizes docs or schema via MCP (readonly) |
+
+Use `/subagent-name` or “Use the … subagent to …” (see each file under `.cursor/agents/`).
+
 ---
 
 ## Rule frontmatter (.mdc)
@@ -166,7 +178,7 @@ is_background: false
 - [Tips and tricks](TIPS-AND-TRICKS.md)
 - [Troubleshooting](TROUBLESHOOTING.md)
 - [Cross-agent comparison](CROSS-AGENT-COMPARISON.md) (Cursor vs Claude, Windsurf, Copilot)
-- [Cursor Rules](https://cursor.sh/docs/rules)
+- [Cursor Rules](https://cursor.com/docs/rules)
 - [Cursor Skills](https://cursor.com/docs/agent/chat/commands)
 - [Cursor Subagents](https://cursor.com/docs/agent/subagents)
 - [Cursor Hooks](https://cursor.com/docs/hooks)

@@ -158,7 +158,7 @@ Details and paths are below.
 ## 11. References
 
 - [AGENTS.md / codingagents.md](https://codingagents.md/formats/agents-md/) — Format and supported agents  
-- [Cursor Rules](https://cursor.sh/docs/rules) — Cursor rules  
+- [Cursor Rules](https://cursor.com/docs/rules) — Cursor rules  
 - [Cursor Subagents](https://cursor.com/docs/agent/subagents) — Cursor subagents  
 - [Cursor Hooks](https://cursor.com/docs/hooks) — Cursor hooks  
 - Claude Code: CLAUDE.md and .claude/rules (see [Anthropic / Claude Code docs](https://docs.anthropic.com) or community guides)  

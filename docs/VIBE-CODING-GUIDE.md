@@ -94,7 +94,7 @@ Then the prompt/instructions in the body.
 
 **Built-in subagents:** Cursor has `explore` (codebase search), `bash` (shell), `browser` (MCP). You don’t configure these.
 
-**In this project:** See `.cursor/agents/verifier.md` and `.cursor/agents/debugger.md` for examples.
+**In this project:** See `.cursor/agents/` — e.g. `verifier.md`, `debugger.md`, `planner.md`, `security-auditor.md`, `mcp-docs-helper.md`.
 
 ---
 
@@ -110,7 +110,7 @@ Then the prompt/instructions in the body.
 - You prefer a single file over multiple rules.
 - You want cross-tool compatibility.
 
-**In this project:** See root `AGENTS.md` for a minimal example.
+**In this project:** See root `AGENTS.md` for a minimal example; [frontend/AGENTS.md](../frontend/AGENTS.md) shows nested instructions for a subdirectory.
 
 ---
 
@@ -180,7 +180,7 @@ Start small (e.g. one rule + one skill), then add more as you see repeated mista
 
 ## 9. Further reading
 
-- [Cursor Rules](https://cursor.sh/docs/rules)
+- [Cursor Rules](https://cursor.com/docs/rules)
 - [Cursor Skills / Commands](https://cursor.com/docs/agent/chat/commands)
 - [Cursor Subagents](https://cursor.com/docs/agent/subagents)
 - [Cursor Hooks](https://cursor.com/docs/hooks)

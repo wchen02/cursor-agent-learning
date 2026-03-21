@@ -99,4 +99,4 @@ Quick fixes for when rules, skills, subagents, or hooks don’t behave as expect
 
 - [QUICK-REFERENCE.md](QUICK-REFERENCE.md) — Paths, frontmatter, hook events.
 - [TIPS-AND-TRICKS.md](TIPS-AND-TRICKS.md) — Context, @-mentions, precedence, safety.
-- [Cursor Rules](https://cursor.sh/docs/rules) / [Cursor Hooks](https://cursor.com/docs/hooks) / [Cursor Subagents](https://cursor.com/docs/agent/subagents) — Official docs.
+- [Cursor Rules](https://cursor.com/docs/rules) / [Cursor Hooks](https://cursor.com/docs/hooks) / [Cursor Subagents](https://cursor.com/docs/agent/subagents) — Official docs.

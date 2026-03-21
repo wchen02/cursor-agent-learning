@@ -240,7 +240,7 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 
 ## 10. Local file memory (Markdown in the repo)
 
-**Goal:** Persist **session-spanning context**—decisions, open questions, constraints—in a **normal Markdown file** the agent reads at the start of work and updates after substantive changes. Complements **rules** (stable conventions) and **chat history** (ephemeral). Learn this **before** the full project vibe master workflow (§11): same “persist in Markdown” idea at **one-file** scale.
+**Goal:** Persist **session-spanning context**—decisions, open questions, constraints—in a **normal Markdown file** the agent reads at the start of work and updates after substantive changes. Complements **rules** (stable conventions) and **chat history** (ephemeral). Learn this **before** the full project vibe master workflow (**section 11** below — [EXERCISES.md](EXERCISES.md) exercise **20**): same “persist in Markdown” idea at **one-file** scale.
 
 **Flow:**
 
@@ -254,7 +254,7 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 - **Skill:** **`/local-file-memory`** (`.cursor/skills/local-file-memory/SKILL.md`) then describe the task or “resume from memory.”
 - Or manually: “Read `.cursor/agent-memory/MEMORY.md` first, then …” and “Update the memory file with what we decided.”
 
-**When to use vs project vibe master:** One file or a few files = **lightweight** (this section). Split state under `.cursor/project-vibe-master/` + **`/project-vibe-master-workflow`** = full orchestration — see **§11** below and exercise **20** in [EXERCISES.md](EXERCISES.md).
+**When to use vs project vibe master:** One file or a few files = **lightweight** (this section; [EXERCISES.md](EXERCISES.md) exercise **19**). Split state under `.cursor/project-vibe-master/` + **`/project-vibe-master-workflow`** = full orchestration — see **section 11** below and exercise **20** in [EXERCISES.md](EXERCISES.md).
 
 **Skills:** `local-file-memory` (`.cursor/skills/local-file-memory/SKILL.md`)  
 **Written workflow:** [examples/agent-frameworks/local-file-memory.md](../examples/agent-frameworks/local-file-memory.md)  
@@ -326,8 +326,8 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 
 - **Tools / shell / script calling (learning)** — **Skill** `/tool-script-calling`, safe scripts under [examples/scripts/](../examples/scripts/), write-up [tools-and-shell-calling.md](../examples/agent-frameworks/tools-and-shell-calling.md). Optional **project-docs** MCP tool `list_example_scripts`.
 
-- **Local file memory** — **Skill** `/local-file-memory` (`.cursor/skills/local-file-memory/SKILL.md`), **write-up** [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md), **template** [local-file-memory-template/](../examples/agent-frameworks/local-file-memory-template/). Read/update a Markdown memory file across Agent chats (lightweight persistence). Do **§10** before project vibe master.
+- **Local file memory** — **Skill** `/local-file-memory` (`.cursor/skills/local-file-memory/SKILL.md`), **write-up** [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md), **template** [local-file-memory-template/](../examples/agent-frameworks/local-file-memory-template/). Read/update a Markdown memory file across Agent chats (lightweight persistence). Do **[EXERCISES.md](EXERCISES.md) §19** (or run `/local-file-memory`) before **§20** / project vibe master.
 
 - **Project vibe master (full stack)** — **Skill** `/project-vibe-master-workflow` (`.cursor/skills/project-vibe-master-workflow/SKILL.md`), **reference** `reference.md`, **write-up** [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md), **state template** [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/), **generated data dir** [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/). Orchestrates rules, scripts, MCP, hooks, subagents, HITL, and review/deploy skills; **persists progress** under `.cursor/project-vibe-master/` (split Markdown files) for rerun/resume (advanced).
 
-See [ADVANCED-USAGE.md](ADVANCED-USAGE.md) for orchestrator patterns and [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax.
+See [ADVANCED-USAGE.md](ADVANCED-USAGE.md) for orchestrator patterns, [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax, and [VERIFICATION.md](VERIFICATION.md) to confirm frameworks behave as expected.

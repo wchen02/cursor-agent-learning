@@ -175,6 +175,8 @@ is_background: false
 - [Advanced usage](ADVANCED-USAGE.md)
 - [Agent framework examples](AGENT-FRAMEWORK-EXAMPLES.md)
 - [Exercises](EXERCISES.md)
+- [Learning schedule](LEARNING-SCHEDULE.md)
+- [Verification guide](VERIFICATION.md)
 - [Tips and tricks](TIPS-AND-TRICKS.md)
 - [Troubleshooting](TROUBLESHOOTING.md)
 - [Cross-agent comparison](CROSS-AGENT-COMPARISON.md) (Cursor vs Claude, Windsurf, Copilot)

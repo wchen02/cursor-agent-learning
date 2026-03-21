@@ -186,6 +186,8 @@ Start small (e.g. one rule + one skill), then add more as you see repeated mista
 - [Cursor Hooks](https://cursor.com/docs/hooks)
 - [Quick Reference](QUICK-REFERENCE.md) (paths and syntax in this repo)
 - [Exercises](EXERCISES.md) (hands-on tasks so learning sticks)
+- [Learning schedule](LEARNING-SCHEDULE.md) (day-by-day map to exercise numbers)
+- [Verification](VERIFICATION.md) (smoke tests and systematic checks)
 - [Tips and tricks](TIPS-AND-TRICKS.md) — context, @-mentions, precedence, hooks, MCP
 - [Troubleshooting](TROUBLESHOOTING.md) — when rules/skills/hooks don’t work
 - [Cross-agent comparison](CROSS-AGENT-COMPARISON.md) — same concepts in Claude Code, Windsurf, Copilot; setup differences

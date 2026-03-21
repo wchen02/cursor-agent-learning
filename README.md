@@ -12,6 +12,7 @@ A hands-on project to learn **Cursor’s agent customization**: rules, skills, s
 | **[docs/QUICK-REFERENCE.md](docs/QUICK-REFERENCE.md)** | Cheat sheet: paths, syntax, hook events |
 | **[docs/EXERCISES.md](docs/EXERCISES.md)** | Hands-on exercises so learning sticks (rules, skills, subagents, hooks, frameworks) |
 | **[docs/LEARNING-SCHEDULE.md](docs/LEARNING-SCHEDULE.md)** | Day-by-day learning plan mapped to those exercises (14-day, 10-day intensive, optional MCP + advanced incl. local file memory) |
+| **[docs/VERIFICATION.md](docs/VERIFICATION.md)** | Smoke tests and deeper checks that `.cursor/` and frameworks work as intended |
 | **[docs/TIPS-AND-TRICKS.md](docs/TIPS-AND-TRICKS.md)** | Context discipline, @-mentions, precedence, parallel/resume subagents, prompt-based hooks, MCP, .cursorignore |
 | **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)** | When rules/skills/hooks/subagents don’t work — quick fixes |
 | **[docs/CROSS-AGENT-COMPARISON.md](docs/CROSS-AGENT-COMPARISON.md)** | Cursor vs Claude Code, Windsurf, Copilot: differences and setup (AGENTS.md, rules, skills, hooks) |

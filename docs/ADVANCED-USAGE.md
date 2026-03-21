@@ -8,7 +8,7 @@ This doc covers advanced patterns for rules, skills, subagents, hooks, and conte
 
 ### Rule that references a file
 
-Rules stay short by **pointing to** canonical examples instead of inlining them. Use `@path/to/file` in the rule body so the agent loads that file when the rule applies.
+Rules stay short by **pointing to** a shared example file instead of inlining it. Use `@path/to/file` in the rule body so the agent loads that file when the rule applies.
 
 **Example:** `.cursor/rules/api-conventions.mdc` applies only to API-related files (`**/api/**`, `**/routes/**`) and references `examples/api-route-template.ts`. The agent gets the rule plus the template in context.
 
@@ -25,7 +25,7 @@ When adding or editing API routes:
 - Never log request bodies that may contain secrets
 ```
 
-**Why it’s advanced:** Scoped by path, keeps rule small, single source of truth for the pattern.
+**Why it’s advanced:** Scoped by path, keeps the rule small; the pattern lives in one referenced file.
 
 ### Multiple globs and manual invocation
 
@@ -162,7 +162,7 @@ For command hooks you can restrict when they run:
 
 ### Project vibe master workflow (split state + full stack)
 
-- **Pattern** — Copy the bundled template tree **`.cursor/skills/project-vibe-master-workflow/initial-state/`** to **`.cursor/project-vibe-master/`** for **resume** state (many small Markdown files). Put **generated** practice artifacts (exports, scratch captures) in **`.cursor/skills/project-vibe-master-workflow/data/`** only.
+- **Pattern, paths, and flow** — [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11; exercise steps in [EXERCISES.md](EXERCISES.md) §20.
 - **Write-up** — [examples/agent-frameworks/project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md).
 - **Skill** — `/project-vibe-master-workflow` (`.cursor/skills/project-vibe-master-workflow/SKILL.md`), **technique map** `reference.md`.
 - **Pointer (legacy links)** — [examples/agent-frameworks/project-vibe-master-state.template.md](../examples/agent-frameworks/project-vibe-master-state.template.md).
@@ -215,6 +215,6 @@ See [TIPS-AND-TRICKS.md](TIPS-AND-TRICKS.md) for when MCP helps and subagent inh
 | **Agile lifecycle + MCP** | **`examples/agent-frameworks/agile-project-lifecycle-mcp.md`** |
 | **MCP hooks (audit/gate)** | **`examples/agent-frameworks/mcp-hooks-audit.md`** |
 | **Tools / shell / MCP `list_example_scripts`** | **`examples/agent-frameworks/tools-and-shell-calling.md`**, **`examples/scripts/`** |
-| **Project vibe master (split state template + `data/`)** | **`.cursor/skills/project-vibe-master-workflow/initial-state/`**, **`.cursor/skills/project-vibe-master-workflow/data/`**, **`examples/agent-frameworks/project-vibe-master-workflow.md`** |
+| **Project vibe master (split state)** | [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11 · [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md) · skill `project-vibe-master-workflow/` |
 
-See [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax, and [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md) for core concepts.
+See [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax and [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md) for core concepts.

@@ -1,6 +1,6 @@
 # Learning schedule (by day)
 
-Use this with **[EXERCISES.md](EXERCISES.md)** — each day lists **which exercise numbers** to do; open `EXERCISES.md` for full steps and verify hints.
+Use this with **[EXERCISES.md](EXERCISES.md)** — each day lists **which exercise numbers** to do; open that file for full steps and hints.
 
 **Assumptions:** This repo is open in Cursor; budget about **45–90 minutes** per day (longer on framework days if you want deeper runs).
 
@@ -33,7 +33,7 @@ Use this with **[EXERCISES.md](EXERCISES.md)** — each day lists **which exerci
 
 ## Optional: MCP + advanced (Days 15–20)
 
-**Exercises 15–17** need MCP setup per [examples/mcp-servers/README.md](../examples/mcp-servers/README.md). **Exercise 18** uses repo shell scripts from [examples/scripts/](../examples/scripts/); optional **project-docs** MCP adds `list_example_scripts`. **Exercise 19** is **`/local-file-memory`** (Markdown memory file — see [EXERCISES.md](EXERCISES.md) §19, [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md)). **Exercise 20** is the full-stack **`/project-vibe-master-workflow`** (copy [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/) → `.cursor/project-vibe-master/`; optional practice artifacts in [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/) — see [EXERCISES.md](EXERCISES.md) §20).
+**Prerequisites, paths, and steps for 15–20:** [EXERCISES.md](EXERCISES.md) (optional MCP block, exercise **18**, §**19**–§**20**). MCP server setup: [examples/mcp-servers/README.md](../examples/mcp-servers/README.md).
 
 When you run MCP-backed steps, apply `.cursor/rules/mcp-patterns.mdc` (or @-mention `@mcp-patterns` in chat).
 
@@ -43,8 +43,8 @@ When you run MCP-backed steps, apply `.cursor/rules/mcp-patterns.mdc` (or @-ment
 | **16** | **16** | MCP hooks audit pattern (read + optional merge) |
 | **17** | **17** | `/agile-project-lifecycle-mcp` — tiny idea + gates |
 | **18** (optional) | **18** | `/tool-script-calling` — shell demos + optional `list_example_scripts` |
-| **19** (optional) | **19** | `/local-file-memory` — read/update `.cursor/agent-memory/MEMORY.md` across chats ([local-file-memory.md](../examples/agent-frameworks/local-file-memory.md)) |
-| **20** (optional) | **20** | `/project-vibe-master-workflow` — template in skill `initial-state/` → `.cursor/project-vibe-master/` + gates ([project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md)) |
+| **19** (optional) | **19** | `/local-file-memory` — see [EXERCISES.md](EXERCISES.md) §19 · [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md) |
+| **20** (optional) | **20** | `/project-vibe-master-workflow` — see [EXERCISES.md](EXERCISES.md) §20 · [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md) |
 
 ---
 
@@ -79,6 +79,6 @@ Use if you have **~60–120 min/day** and want to finish core content (exercises
 | 15–17 | MCP (optional) |
 | 18 | Tools / shell / script calling (optional) |
 | 19 | Local file memory — Markdown persistence across chats (optional) |
-| 20 | Project vibe master — full-stack orchestration; copy skill `initial-state/` → `.cursor/project-vibe-master/`; optional practice artifacts in skill `data/` |
+| 20 | Project vibe master — full-stack + split state; steps in [EXERCISES.md](EXERCISES.md) §20 · narrative [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11 |
 
 For all example categories, see [examples/README.md](../examples/README.md). Framework runbooks by theme: [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md).

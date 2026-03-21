@@ -326,19 +326,4 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 
 ## Customizing frameworks
 
-- **Add or remove steps** — Edit the skill’s SKILL.md or the workflow markdown in `examples/agent-frameworks/`.
-- **Add rules** — @-mention rules inside the workflow (e.g. `@api-conventions` when implementing API steps).
-- **Add subagents** — Create new agents in `.cursor/agents/` and reference them in the skill (e.g. “Then invoke the code-reviewer subagent”).
-- **Chain skills** — A skill can say “After step 3, run the code-review skill” so one command runs multiple workflows.
-
-- **Human-in-the-loop (HITL)** — Add a step where the agent stops and waits for explicit human approval before proceeding. See [human-in-the-loop](../examples/agent-frameworks/human-in-the-loop.md), [release-with-approval](../examples/agent-frameworks/release-with-approval.md), [idea-to-completion](../examples/agent-frameworks/idea-to-completion.md) (loop + two gates), and [agile-project-lifecycle](../examples/agent-frameworks/agile-project-lifecycle.md) (full agile lifecycle + feedback loop).
-
-- **MCP (advanced)** — Dedicated **skill** `/agile-project-lifecycle-mcp`, **skill** `/mcp-docs-and-implement`, **rule** `@mcp-patterns` (`.cursor/rules/mcp-patterns.mdc`), **agent** `mcp-docs-helper`, and **hooks** (`.cursor/hooks/examples/mcp-hooks.example.json`, `.cursor/hooks/advanced/mcp-audit.sh`). See [mcp-docs-and-implement](../examples/agent-frameworks/mcp-docs-and-implement.md), [mcp-hooks-audit](../examples/agent-frameworks/mcp-hooks-audit.md), and [agile-project-lifecycle-mcp](../examples/agent-frameworks/agile-project-lifecycle-mcp.md).
-
-- **Tools / shell / script calling (learning)** — **Skill** `/tool-script-calling`, safe scripts under [examples/scripts/](../examples/scripts/), write-up [tools-and-shell-calling.md](../examples/agent-frameworks/tools-and-shell-calling.md). Optional **project-docs** MCP tool `list_example_scripts`.
-
-- **Local file memory** — **Skill** `/local-file-memory` (`.cursor/skills/local-file-memory/SKILL.md`), **write-up** [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md), **template** [local-file-memory-template/](../examples/agent-frameworks/local-file-memory-template/). Read/update a Markdown memory file across Agent chats (lightweight persistence). Do **[EXERCISES.md](EXERCISES.md) §19** (or run `/local-file-memory`) before **§20** / project vibe master.
-
-- **Project vibe master (full stack)** — **Skill** `/project-vibe-master-workflow` (`.cursor/skills/project-vibe-master-workflow/SKILL.md`), **reference** `reference.md`, **write-up** [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md), **state template** [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/), **generated data dir** [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/). Orchestrates rules, scripts, MCP, hooks, subagents, HITL, and review/deploy skills; **persists progress** under `.cursor/project-vibe-master/` (split Markdown files) for rerun/resume (advanced).
-
-See [ADVANCED-USAGE.md](ADVANCED-USAGE.md) for orchestrator patterns, [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax, and [VERIFICATION.md](VERIFICATION.md) to confirm frameworks behave as expected.
+Edit **skills** under `.cursor/skills/`, **runbooks** under `examples/agent-frameworks/`, and **rules** under `.cursor/rules/`. @-mention rules inside a workflow, add subagents under `.cursor/agents/` and reference them from skills, or chain skills (“after step 3, run `/code-review`”). HITL, MCP, shell, and on-disk state are covered in §5–11 above; orchestration patterns in [ADVANCED-USAGE.md](ADVANCED-USAGE.md). Confirm behavior with [VERIFICATION.md](VERIFICATION.md). Paths and syntax: [QUICK-REFERENCE.md](QUICK-REFERENCE.md).

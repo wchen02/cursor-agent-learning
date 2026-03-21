@@ -31,24 +31,11 @@ Paths, syntax, and hook events in one place.
 
 Use `@rule-name` to manually invoke a rule.
 
-### Skills
+### Skills (this repo)
 
-| Skill | Description |
-|-------|-------------|
-| `agile-project-lifecycle` | Full agile development lifecycle at project level: rough idea → requirements → development → unit/integration/e2e tests → feedback loop with human-in-the-loop until completion |
-| `agile-project-lifecycle-mcp` | Full agile lifecycle with MCP: use MCP to fetch current docs/API schema during discovery and development |
-| `bugfix-and-verify` | Fixes bugs or test failures using debugger → fix → verify |
-| `code-review` | Review code for correctness, style, and maintainability |
-| `deploy-checklist` | Run a pre-deploy checklist (tests, build, env) |
-| `feature-development` | Implements a feature using plan → implement → verify |
-| `idea-to-completion` | Takes a rough idea to project completion with research, plan, implement-verify loop, and human-in-the-loop gates |
-| `local-file-memory` | Read and update a Markdown memory file in the repo for context across Agent chats |
-| `mcp-docs-and-implement` | Implement using up-to-date docs or APIs via MCP |
-| `project-vibe-master-workflow` | End-to-end project-level vibe workflow: template in skill `initial-state/`, resume under `.cursor/project-vibe-master/`; optional practice artifacts in skill `data/`; combines rules, shell/scripts, MCP, hooks, subagents, HITL, and review/deploy skills |
-| `release-with-approval` | Prepares a customer-facing or production release with human approval before final steps |
-| `research-plan-implement` | Research codebase first, then plan, then implement |
-| `security-audit` | Run a security audit (dependencies, secrets, auth, inputs) |
-| `tool-script-calling` | Practice agent shell commands, hook scripts around shell, and MCP tool calls |
+`agile-project-lifecycle` · `agile-project-lifecycle-mcp` · `bugfix-and-verify` · `code-review` · `deploy-checklist` · `feature-development` · `idea-to-completion` · `local-file-memory` · `mcp-docs-and-implement` · `project-vibe-master-workflow` · `release-with-approval` · `research-plan-implement` · `security-audit` · `tool-script-calling`
+
+Each skill’s **description and steps:** `.cursor/skills/<name>/SKILL.md`. **When to use which:** [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md#summary-table).
 
 Use `/skill-name` or `@skill-name` to invoke a skill.
 

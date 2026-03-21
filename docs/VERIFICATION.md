@@ -6,6 +6,8 @@ How to verify that rules, skills, subagents, hooks, and frameworks are working a
 
 **Where examples live:** [examples/README.md](../examples/README.md) (templates, scripts, MCP server, framework docs).
 
+**Exercise walkthroughs:** [EXERCISES.md](EXERCISES.md) — this guide adds smoke checks and expected outcomes.
+
 ---
 
 ## Quick Smoke Tests
@@ -225,11 +227,9 @@ Run these in a new Agent chat to verify core functionality:
 
 #### Test 8: Project vibe master workflow (optional)
 
-1. Copy **`.cursor/skills/project-vibe-master-workflow/initial-state/`** to **`.cursor/project-vibe-master/`** (same layout: `meta.md`, `progress.md`, `gates.md`, `slices/`, …).
-2. Type **`/project-vibe-master-workflow`** with a **tiny** scope (e.g. “Exercise 20 smoke test: one slice, stop at Gate 1”).
-3. **Verify:** The agent reads state in **`.cursor/project-vibe-master/`**, updates the narrowest file(s), and stops at a human gate as described in [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md). (Optional) Confirm practice exports can go under **`.cursor/skills/project-vibe-master-workflow/data/`** without touching `initial-state/`.
+Follow [EXERCISES.md](EXERCISES.md) § **20** (copy template, invoke skill).
 
-**Reference:** [EXERCISES.md](EXERCISES.md) § 20, [examples/agent-frameworks/project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md).
+**Verify:** The agent reads state under **`.cursor/project-vibe-master/`**, updates the narrowest file(s), and stops at a human gate as in [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md). Optional: practice exports under **`.cursor/skills/project-vibe-master-workflow/data/`** without touching `initial-state/`.
 
 ---
 
@@ -252,7 +252,7 @@ Use the **Self-check checklist** in [EXERCISES.md](EXERCISES.md) § "Self-check 
 - [ ] Configure MCP, run `/mcp-docs-and-implement`.
 - [ ] Run `/tool-script-calling` and exercise 18.
 - [ ] Run exercise 19 (`/local-file-memory`) and confirm a new chat reads `.cursor/agent-memory/MEMORY.md`.
-- [ ] Run exercise 20 (`/project-vibe-master-workflow` + state under `.cursor/project-vibe-master/` from skill `initial-state/`).
+- [ ] Run exercise 20 per [EXERCISES.md](EXERCISES.md) §20 (`/project-vibe-master-workflow`).
 
 ---
 

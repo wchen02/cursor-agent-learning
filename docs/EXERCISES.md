@@ -4,7 +4,7 @@ Hands-on exercises to reinforce rules, skills, subagents, AGENTS.md, hooks, and 
 
 **Before you start:** Open this project in Cursor and skim [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md). Use [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax.
 
-**Day-by-day plan:** [LEARNING-SCHEDULE.md](LEARNING-SCHEDULE.md) — 14-day pace, 10-day intensive, optional MCP days **15–17**, optional tools/shell **18**, optional **19** (local file memory), optional full-stack **20** (`/project-vibe-master-workflow`).
+**Day-by-day plan:** [LEARNING-SCHEDULE.md](LEARNING-SCHEDULE.md) — maps each day to exercise **numbers** (14-day, 10-day intensive, optional **15–20**). **Step-by-step instructions** for each exercise are the numbered sections below in this file.
 
 **Examples index:** [examples/README.md](../examples/README.md) (all categories). **Framework runbooks:** [examples/agent-frameworks/README.md](../examples/agent-frameworks/README.md). Long-form overview: [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md).
 
@@ -182,7 +182,7 @@ Hands-on exercises to reinforce rules, skills, subagents, AGENTS.md, hooks, and 
 
 **Verify:** For frameworks with HITL gates (`/idea-to-completion`, `/release-with-approval`, `/agile-project-lifecycle`), you see explicit gates where the agent stops and waits for your reply. Frameworks without gates (`/feature-development`, `/bugfix-and-verify`) run plan → implement → verify continuously.
 
-**Hint:** Keep the first run small (one file, one function) so you focus on the flow, not the code size. For **research** and **security** frameworks, use exercises 13–14. For **MCP** workflows, use exercises 15–17 after configuring MCP ([AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §8). For **shell vs MCP discovery**, use exercise **18**. For **Markdown memory across chats** (one file, decisions + open questions), use exercise **19** ([local-file-memory.md](../examples/agent-frameworks/local-file-memory.md)). For the **full combined narrative** (rules, scripts, MCP, hooks, subagents, HITL, review/deploy) with **split on-disk state** (template: `.cursor/skills/project-vibe-master-workflow/initial-state/` → `.cursor/project-vibe-master/`), use exercise **20** ([AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11).
+**Hint:** Keep the first run small (one file, one function) so you focus on the flow, not the code size. **Research / security:** exercises **13–14**. **MCP:** **15–17** ([AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §8). **Shell vs MCP discovery:** **18**. **Markdown memory:** **19** (§19 below; [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md)). **Full stack + split state:** **20** (§20 below; overview [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11).
 
 ---
 

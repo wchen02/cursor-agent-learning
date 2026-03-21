@@ -131,16 +131,7 @@ Then the prompt/instructions in the body.
 - Audit MCP or file access.
 - Subagent lifecycle: `subagentStart` / `subagentStop`.
 
-**Agent hook events (summary):**
-
-- `sessionStart` / `sessionEnd`
-- `beforeSubmitPrompt`
-- `beforeReadFile` / `afterFileEdit`
-- `beforeShellExecution` / `afterShellExecution`
-- `beforeMCPExecution` / `afterMCPExecution`
-- `subagentStart` / `subagentStop`
-- `preToolUse` / `postToolUse` / `postToolUseFailure`
-- `afterAgentResponse` / `afterAgentThought`, `stop`, `preCompact`
+**Hook event names (full table):** [QUICK-REFERENCE.md](QUICK-REFERENCE.md#hooks-events-agent).
 
 **In this project:** See `.cursor/hooks.json` and `.cursor/hooks/` for example config and scripts.
 
@@ -158,11 +149,9 @@ Then the prompt/instructions in the body.
 
 **What it is:** A **pattern**, not a separate Cursor product: you store notes the agent should remember next time in a **normal file** (usually Markdown under `.cursor/`, e.g. `.cursor/agent-memory/MEMORY.md`). New Agent chats do not see old thread history, but they **can read the file** if you ask—or if a **skill** tells them to read and update it after each session.
 
-**Why it helps:** Captures **decisions**, **open questions**, and **constraints** you would otherwise re-type. Works well with git (reviewable, diffable). For a **single** memory log, one file is enough; for long projects, **split files** or the **`/project-vibe-master-workflow`** template ([`initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/) inside that skill) scale better.
+**Why it helps:** Captures **decisions**, **open questions**, and **constraints** you would otherwise re-type. Works well with git (reviewable, diffable). One Markdown file scales to lightweight use; split on-disk state + full orchestration scales to large product-style runs.
 
-**How to try it:** Skill **`/local-file-memory`**, write-up [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md), exercise **19** in [EXERCISES.md](EXERCISES.md). Do not put secrets in memory files.
-
-**Split state + full orchestration (advanced):** Skill **`/project-vibe-master-workflow`**, exercise **20** — copy [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/) to `.cursor/project-vibe-master/`; optional practice artifacts in [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/). Write-up [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md).
+**How to try:** [AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §10–§11; [EXERCISES.md](EXERCISES.md) §19–§20; runbooks [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md) and [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md). Do not put secrets in memory files.
 
 ---
 
@@ -172,7 +161,7 @@ Then the prompt/instructions in the body.
 2. **Procedures:** Add **skills** for workflows you run often (deploy, review, test, release).
 3. **Heavy or parallel work:** Add **subagents** (verifier, debugger, reviewer) and invoke them by name or let the agent delegate.
 4. **Safety and automation:** Use **hooks** to format, audit, or gate risky operations.
-5. **Session-spanning context (optional):** Add a **memory file** and use **`/local-file-memory`** or “read memory before continuing” so new chats stay aligned with past decisions. For long product-style work with gates and many files, use **`/project-vibe-master-workflow`** and split state under `.cursor/project-vibe-master/` (template from the skill’s `initial-state/`).
+5. **Session-spanning context (optional):** See [§7 Local file memory](#7-local-file-memory-persist-across-chats) above (links to exercises §19–§20 and framework §10–§11).
 
 Start small (e.g. one rule + one skill), then add more as you see repeated mistakes or repeated workflows.
 

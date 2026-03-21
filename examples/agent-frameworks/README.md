@@ -64,23 +64,4 @@ External tools, hook gates, and safe shell demos (often needs [../mcp-servers/RE
 
 **Cross-links:** **Rule** `@mcp-patterns` ([.cursor/rules/mcp-patterns.mdc](../../.cursor/rules/mcp-patterns.mdc)) · **agent** [mcp-docs-helper](../../.cursor/agents/mcp-docs-helper.md) · **scripts** [../scripts/](../scripts/) · **MCP setup** [../mcp-servers/README.md](../mcp-servers/README.md), [.cursor/mcp.json.example](../../.cursor/mcp.json.example).
 
----
-
-## 5. Quick map: skill → doc
-
-| Skill / command | Doc |
-|-----------------|-----|
-| `/feature-development` | [feature-development.md](feature-development.md) |
-| `/bugfix-and-verify` | [bugfix-and-verify.md](bugfix-and-verify.md) |
-| `/research-plan-implement` | [research-plan-implement.md](research-plan-implement.md) |
-| `/security-audit` | [security-review.md](security-review.md) |
-| `/release-with-approval` | [release-with-approval.md](release-with-approval.md) |
-| `/idea-to-completion` | [idea-to-completion.md](idea-to-completion.md) |
-| `/agile-project-lifecycle` | [agile-project-lifecycle.md](agile-project-lifecycle.md) |
-| `/agile-project-lifecycle-mcp` | [agile-project-lifecycle-mcp.md](agile-project-lifecycle-mcp.md) |
-| `/mcp-docs-and-implement` | [mcp-docs-and-implement.md](mcp-docs-and-implement.md) |
-| `/tool-script-calling` | [tools-and-shell-calling.md](tools-and-shell-calling.md) |
-| `/local-file-memory` | [local-file-memory.md](local-file-memory.md) |
-| `/project-vibe-master-workflow` | [project-vibe-master-workflow.md](project-vibe-master-workflow.md) |
-
-Full overview and customization: [docs/AGENT-FRAMEWORK-EXAMPLES.md](../../docs/AGENT-FRAMEWORK-EXAMPLES.md).
+**Skill → doc** mapping matches the tables in §1–4. A single matrix (with “use when”): [docs/AGENT-FRAMEWORK-EXAMPLES.md § Summary table](../../docs/AGENT-FRAMEWORK-EXAMPLES.md#summary-table). Full narrative and customization: [docs/AGENT-FRAMEWORK-EXAMPLES.md](../../docs/AGENT-FRAMEWORK-EXAMPLES.md).

@@ -8,7 +8,7 @@ A hands-on project to learn **Cursor’s agent customization**: rules, skills, s
 |------|--------|
 | **[docs/VIBE-CODING-GUIDE.md](docs/VIBE-CODING-GUIDE.md)** | Main guide: concepts, when to use what, best practices |
 | **[docs/ADVANCED-USAGE.md](docs/ADVANCED-USAGE.md)** | Advanced: rule refs, multi-file skills, subagent orchestrator, blocking/audit hooks |
-| **[docs/AGENT-FRAMEWORK-EXAMPLES.md](docs/AGENT-FRAMEWORK-EXAMPLES.md)** | Agent frameworks: plan→implement→verify, bugfix→verify, security review, research→plan→implement, release/HITL, agile lifecycle, MCP variants, **`/tool-script-calling`**, **`/local-file-memory`**, **`/project-vibe-master-workflow`** (split state) |
+| **[docs/AGENT-FRAMEWORK-EXAMPLES.md](docs/AGENT-FRAMEWORK-EXAMPLES.md)** | Framework walkthroughs (skills + subagents + gates); [summary table](docs/AGENT-FRAMEWORK-EXAMPLES.md#summary-table) |
 | **[docs/QUICK-REFERENCE.md](docs/QUICK-REFERENCE.md)** | Cheat sheet: paths, syntax, hook events |
 | **[docs/EXERCISES.md](docs/EXERCISES.md)** | Hands-on exercises so learning sticks (rules, skills, subagents, hooks, frameworks) |
 | **[docs/LEARNING-SCHEDULE.md](docs/LEARNING-SCHEDULE.md)** | Day-by-day learning plan mapped to those exercises (14-day, 10-day intensive, optional MCP + advanced incl. local file memory) |
@@ -23,15 +23,16 @@ A hands-on project to learn **Cursor’s agent customization**: rules, skills, s
 | **`AGENTS.md`** | Root-level agent instructions; **`frontend/AGENTS.md`** = nested example |
 | **`examples/`** | **[examples/README.md](examples/README.md)** — categorized index: code templates, framework runbooks, shell demos, MCP sample server; **`examples/agent-frameworks/`** groups workflows by theme (delivery, lifecycle, context on disk, MCP/shell) |
 
+**Documentation index:** [docs/README.md](docs/README.md).
+
 ## Quick start
 
 1. **Open this folder in Cursor** so it picks up `.cursor/` and `AGENTS.md`.
 2. **Read the guide**: [docs/VIBE-CODING-GUIDE.md](docs/VIBE-CODING-GUIDE.md).
 3. **Try the examples**:
-   - In Agent chat: mention `@general-conventions` or `@typescript-patterns`, or type `/deploy-checklist`, `/code-review`.
-   - Ask: “Use the verifier subagent to check the last change” or “Run the debugger subagent on this error.”
-   - Agent frameworks: `/feature-development`, `/bugfix-and-verify`, **`/research-plan-implement`** (research first), **`/release-with-approval`**, **`/idea-to-completion`**, or **`/agile-project-lifecycle`** (full agile lifecycle: requirements → unit/integration/e2e → feedback loop + HITL; see [AGENT-FRAMEWORK-EXAMPLES](docs/AGENT-FRAMEWORK-EXAMPLES.md)).
-   - Try advanced: `@api-conventions`, `/security-audit`, `/planner` (then implement), **`/mcp-docs-and-implement`** / **`/agile-project-lifecycle-mcp`** (with MCP configured), **`/tool-script-calling`** (shell + hooks + MCP script discovery), **`/local-file-memory`** (persist notes in a repo Markdown file across chats), **`/project-vibe-master-workflow`** (copy `.cursor/skills/project-vibe-master-workflow/initial-state/` → `.cursor/project-vibe-master/`; optional practice dumps in that skill’s `data/`), or enable `.cursor/hooks/advanced/` (see [ADVANCED-USAGE](docs/ADVANCED-USAGE.md)).
+   - Rules and skills: `@general-conventions`, `@typescript-patterns`, `/deploy-checklist`, `/code-review`, `@api-conventions`, `/security-audit`, `/planner`.
+   - Subagents: e.g. verifier, debugger (see `.cursor/agents/`).
+   - **Workflows:** Pick a skill from [docs/AGENT-FRAMEWORK-EXAMPLES.md](docs/AGENT-FRAMEWORK-EXAMPLES.md#summary-table) or the themed index [examples/agent-frameworks/README.md](examples/agent-frameworks/README.md). MCP, hooks, and split-state setup: [docs/ADVANCED-USAGE.md](docs/ADVANCED-USAGE.md), [examples/mcp-servers/README.md](examples/mcp-servers/README.md), `.cursor/hooks/advanced/`.
    - Edit a file and see the example hook behavior (if hooks are enabled).
 4. **Do the exercises**: [docs/EXERCISES.md](docs/EXERCISES.md) — hands-on tasks for rules, skills, subagents, hooks, and frameworks.
 5. **Use the cheat sheet**: [docs/QUICK-REFERENCE.md](docs/QUICK-REFERENCE.md). **Advanced patterns**: [docs/ADVANCED-USAGE.md](docs/ADVANCED-USAGE.md).

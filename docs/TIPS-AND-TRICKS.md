@@ -14,6 +14,7 @@ Techniques and advanced usage that make rules, skills, subagents, and hooks more
 - **One concern per rule.** Split "API style" and "testing style" into separate rules; @-mention only what you need for the current task.
 - **Keep rules under ~50–500 lines.** If a rule grows, split it or move detail to a referenced doc.
 - **Persist across chats with a memory file.** New Agent threads do not see old messages; keep a Markdown file (e.g. `.cursor/agent-memory/MEMORY.md`) for decisions and open questions, and run **`/local-file-memory`** or @-mention that file when resuming. See [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md) and [EXERCISES.md](EXERCISES.md) §19.
+- **Split state for big workflows.** For the full-stack runbook with many small Markdown files, use **`/project-vibe-master-workflow`**: copy `.cursor/skills/project-vibe-master-workflow/initial-state/` → `.cursor/project-vibe-master/`; put optional exports/scratch in that skill’s `data/`. See [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md) and [EXERCISES.md](EXERCISES.md) §20.
 
 ---
 

@@ -7,7 +7,8 @@ Quick map from **phase** to **rules, skills, subagents, scripts, MCP, hooks** (a
 | Item | Detail |
 |------|--------|
 | **Default directory** | `.cursor/project-vibe-master/` |
-| **Template** | Copy entire [examples/agent-frameworks/project-vibe-master-state/](../../../examples/agent-frameworks/project-vibe-master-state/) folder |
+| **Template** | Copy entire [initial-state/](initial-state/) folder (next to this skill) |
+| **Generated data** | Optional artifacts in [data/](data/) (not resume state) |
 | **Files** | `README.md` (index), `meta.md`, `progress.md`, `gates.md`, `backlog.md`, `sessions.md`, `slices/README.md`, `slices/NN-slug.md` per slice |
 | **When** | Read per **README.md** order every run; create folder from template if missing; touch the **smallest** file that changed (slice work → one slice file only) |
 | **Resume** | **progress.md** + **gates.md** + active file in **slices/**; honor **Gates log** so approved gates are not re-run unless the user asks |
@@ -23,4 +24,4 @@ Quick map from **phase** to **rules, skills, subagents, scripts, MCP, hooks** (a
 
 **Nested workflows (by reference, do not edit their SKILL.md):** `/agile-project-lifecycle`, `/agile-project-lifecycle-mcp`, `/idea-to-completion`, `/research-plan-implement`, `/feature-development`, `/mcp-docs-and-implement`, `/release-with-approval`.
 
-**Docs:** [AGENT-FRAMEWORK-EXAMPLES.md](../../../docs/AGENT-FRAMEWORK-EXAMPLES.md), [project-vibe-master-workflow.md](../../../examples/agent-frameworks/project-vibe-master-workflow.md), [project-vibe-master-state/](../../../examples/agent-frameworks/project-vibe-master-state/).
+**Docs:** [AGENT-FRAMEWORK-EXAMPLES.md](../../../docs/AGENT-FRAMEWORK-EXAMPLES.md), [project-vibe-master-workflow.md](../../../examples/agent-frameworks/project-vibe-master-workflow.md), [initial-state/](initial-state/), [data/](data/).

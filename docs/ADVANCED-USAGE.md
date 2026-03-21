@@ -160,6 +160,13 @@ For command hooks you can restrict when they run:
 - **Skill** — `/local-file-memory` (`.cursor/skills/local-file-memory/SKILL.md`).
 - **Starter file** — [examples/agent-frameworks/local-file-memory-template/MEMORY.md](../examples/agent-frameworks/local-file-memory-template/MEMORY.md).
 
+### Project vibe master workflow (split state + full stack)
+
+- **Pattern** — Copy the bundled template tree **`.cursor/skills/project-vibe-master-workflow/initial-state/`** to **`.cursor/project-vibe-master/`** for **resume** state (many small Markdown files). Put **generated** practice artifacts (exports, scratch captures) in **`.cursor/skills/project-vibe-master-workflow/data/`** only.
+- **Write-up** — [examples/agent-frameworks/project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md).
+- **Skill** — `/project-vibe-master-workflow` (`.cursor/skills/project-vibe-master-workflow/SKILL.md`), **technique map** `reference.md`.
+- **Pointer (legacy links)** — [examples/agent-frameworks/project-vibe-master-state.template.md](../examples/agent-frameworks/project-vibe-master-state.template.md).
+
 ---
 
 ## 5. Nested AGENTS.md
@@ -206,5 +213,6 @@ See [TIPS-AND-TRICKS.md](TIPS-AND-TRICKS.md) for when MCP helps and subagent inh
 | **Agile lifecycle + MCP** | **`examples/agent-frameworks/agile-project-lifecycle-mcp.md`** |
 | **MCP hooks (audit/gate)** | **`examples/agent-frameworks/mcp-hooks-audit.md`** |
 | **Tools / shell / MCP `list_example_scripts`** | **`examples/agent-frameworks/tools-and-shell-calling.md`**, **`examples/scripts/`** |
+| **Project vibe master (split state template + `data/`)** | **`.cursor/skills/project-vibe-master-workflow/initial-state/`**, **`.cursor/skills/project-vibe-master-workflow/data/`**, **`examples/agent-frameworks/project-vibe-master-workflow.md`** |
 
 See [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax, and [VIBE-CODING-GUIDE.md](VIBE-CODING-GUIDE.md) for core concepts.

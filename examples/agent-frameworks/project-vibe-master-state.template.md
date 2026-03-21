@@ -6,12 +6,14 @@ Workflow state is **split across small files** so nothing grows into one giant d
 
 Copy the **entire directory**:
 
-**[project-vibe-master-state/](project-vibe-master-state/)**
+**[`.cursor/skills/project-vibe-master-workflow/initial-state/`](../../.cursor/skills/project-vibe-master-workflow/initial-state/)**
 
 → into your repo as:
 
 **`.cursor/project-vibe-master/`**
 
 Then follow **`/project-vibe-master-workflow`** — the skill reads `README.md` inside that folder first, then `meta.md`, `progress.md`, etc.
+
+**Generated outputs** from practicing the workflow (exports, scratch files, MCP captures) go in **`.cursor/skills/project-vibe-master-workflow/data/`** — not in `initial-state/`.
 
 *(This file remains as a short pointer from older links and docs.)*

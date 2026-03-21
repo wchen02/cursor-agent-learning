@@ -36,4 +36,6 @@ Copy this **entire folder** to:
 
 ## Template source
 
-This folder is shipped in the learning repo as `examples/agent-frameworks/project-vibe-master-state/` — copy it into your project’s `.cursor/project-vibe-master/`.
+This folder ships **inside** the skill at `.cursor/skills/project-vibe-master-workflow/initial-state/` — copy it into your project’s `.cursor/project-vibe-master/`.
+
+**Generated outputs** (exports, scratch captures, MCP dumps, etc. from practicing this workflow) belong in the skill’s **`data/`** folder: `.cursor/skills/project-vibe-master-workflow/data/` — not in `initial-state/` (that tree stays a clean template).

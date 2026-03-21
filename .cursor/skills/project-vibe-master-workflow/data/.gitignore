@@ -1,0 +1,4 @@
+# Generated artifacts only; keep README tracked.
+*
+!.gitignore
+!README.md

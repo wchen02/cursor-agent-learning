@@ -5,7 +5,7 @@
 > **Entry point:** **`/project-vibe-master-workflow`** — [.cursor/skills/project-vibe-master-workflow/SKILL.md](../../.cursor/skills/project-vibe-master-workflow/SKILL.md)  
 > **Technique map:** [.cursor/skills/project-vibe-master-workflow/reference.md](../../.cursor/skills/project-vibe-master-workflow/reference.md)  
 > **Learn first (recommended):** one Markdown memory file + **`/local-file-memory`** — [local-file-memory.md](local-file-memory.md) (exercise **19** in [EXERCISES.md](../../docs/EXERCISES.md)); same persistence idea, single file.  
-> **This workflow (exercise 20):** **split** on-disk state — copy [project-vibe-master-state/](project-vibe-master-state/) → **`.cursor/project-vibe-master/`**. Pointer: [project-vibe-master-state.template.md](project-vibe-master-state.template.md)
+> **This workflow (exercise 20):** **split** on-disk state — copy [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../../.cursor/skills/project-vibe-master-workflow/initial-state/) → **`.cursor/project-vibe-master/`**. Optional generated artifacts → **`.cursor/skills/project-vibe-master-workflow/data/`**. Pointer: [project-vibe-master-state.template.md](project-vibe-master-state.template.md)
 
 This document **does not modify** any existing skill, rule, subagent, or hook; it only **references** them.
 
@@ -15,7 +15,7 @@ This document **does not modify** any existing skill, rule, subagent, or hook; i
 
 Progress lives in **`.cursor/project-vibe-master/`** as **several small Markdown files** so logs and slices do not become one unreadable document.
 
-1. **Create once** — Copy the whole folder [project-vibe-master-state/](project-vibe-master-state/) to `.cursor/project-vibe-master/`.
+1. **Create once** — Copy the whole folder [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../../.cursor/skills/project-vibe-master-workflow/initial-state/) to `.cursor/project-vibe-master/`.
 2. **Layout** — `README.md` (read order + “which file to edit”), `meta.md`, `progress.md` (snapshot + phase checklist), `gates.md`, `backlog.md`, `sessions.md`, and `slices/` (one file per slice + `slices/README.md` index).
 3. **Every agent run** — Read **README.md** then **meta** → **progress** → **gates** → **slices** index → **only the active slice file(s)**; summarize **done vs remaining** and continue from the **first incomplete** step.
 4. **After work** — Update the **narrowest** file: slice work touches **only** `slices/NN-slug.md`; gate decisions go to **gates.md** + **progress.md**; session summaries prepend **sessions.md**; bump **Last updated** in **meta.md**.
@@ -96,6 +96,7 @@ Use **`/project-vibe-master-workflow`**, then describe the project. Optionally a
 - “I have **beforeShellExecution** and **beforeMCPExecution** hooks enabled — respect denials and logs.”
 - “Run **`./examples/scripts/demo-info.sh`** once for orientation.”
 - “**Resume** — read `.cursor/project-vibe-master/` and continue.” *(If the folder exists, the skill does this automatically.)*
+- “**Save exports** to `.cursor/skills/project-vibe-master-workflow/data/` (practice artifacts only; resume state stays in `.cursor/project-vibe-master/`).”
 
 The agent should follow the skill phases and **stop at each gate** until you reply with the exact phrases the skill expects.
 
@@ -120,7 +121,8 @@ The agent should follow the skill phases and **stop at each gate** until you rep
 
 ## See also
 
-- [project-vibe-master-state/](project-vibe-master-state/) — State **folder** template (copy to `.cursor/project-vibe-master/`)
+- [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../../.cursor/skills/project-vibe-master-workflow/initial-state/) — State **folder** template (copy to `.cursor/project-vibe-master/`)
+- [`.cursor/skills/project-vibe-master-workflow/data/`](../../.cursor/skills/project-vibe-master-workflow/data/) — Generated artifacts from practice (not resume state)
 - [project-vibe-master-state.template.md](project-vibe-master-state.template.md) — Short pointer for old links
 - [docs/AGENT-FRAMEWORK-EXAMPLES.md](../../docs/AGENT-FRAMEWORK-EXAMPLES.md) — Full framework index
 - [agile-project-lifecycle-mcp.md](agile-project-lifecycle-mcp.md) — Agile + MCP detail

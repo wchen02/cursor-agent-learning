@@ -44,7 +44,7 @@ Use `@rule-name` to manually invoke a rule.
 | `idea-to-completion` | Takes a rough idea to project completion with research, plan, implement-verify loop, and human-in-the-loop gates |
 | `local-file-memory` | Read and update a Markdown memory file in the repo for context across Agent chats |
 | `mcp-docs-and-implement` | Implement using up-to-date docs or APIs via MCP |
-| `project-vibe-master-workflow` | End-to-end project-level vibe workflow with split on-disk state for resume; combines rules, shell/scripts, MCP, hooks, subagents, HITL, and review/deploy skills |
+| `project-vibe-master-workflow` | End-to-end project-level vibe workflow: template in skill `initial-state/`, resume under `.cursor/project-vibe-master/`; optional practice artifacts in skill `data/`; combines rules, shell/scripts, MCP, hooks, subagents, HITL, and review/deploy skills |
 | `release-with-approval` | Prepares a customer-facing or production release with human approval before final steps |
 | `research-plan-implement` | Research codebase first, then plan, then implement |
 | `security-audit` | Run a security audit (dependencies, secrets, auth, inputs) |

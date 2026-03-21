@@ -268,7 +268,7 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 
 **Recommended first:** [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md) (exercise **19**) — one-file persisted memory; this workflow scales the same idea to **split state** plus a full stack runbook (exercise **20**).
 
-**On-disk progress (resume):** The skill uses **`.cursor/project-vibe-master/`** — copy the template tree [project-vibe-master-state/](../examples/agent-frameworks/project-vibe-master-state/) (split files: `meta.md`, `progress.md`, `gates.md`, `slices/`, etc.) so every run **reads** in order and **updates only the files that changed**. Rerun **`/project-vibe-master-workflow`** in a new chat to pick up where you left off. [project-vibe-master-state.template.md](../examples/agent-frameworks/project-vibe-master-state.template.md) is a short pointer for older links.
+**On-disk progress (resume):** The skill uses **`.cursor/project-vibe-master/`** — copy the template tree [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/) (split files: `meta.md`, `progress.md`, `gates.md`, `slices/`, etc.) so every run **reads** in order and **updates only the files that changed**. Rerun **`/project-vibe-master-workflow`** in a new chat to pick up where you left off. Optional **generated** practice artifacts go in [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/). [project-vibe-master-state.template.md](../examples/agent-frameworks/project-vibe-master-state.template.md) is a short pointer for older links.
 
 **Flow (high level):**
 
@@ -284,7 +284,7 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 - **Skill:** **`/project-vibe-master-workflow`** (`.cursor/skills/project-vibe-master-workflow/SKILL.md`) then describe the project (e.g. “Greenfield task API + React UI with Stripe; use MCP for docs; I have MCP audit hooks on”).
 - **Technique map:** `.cursor/skills/project-vibe-master-workflow/reference.md`
 - **Written workflow:** [examples/agent-frameworks/project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md)
-- **State folder (template):** [examples/agent-frameworks/project-vibe-master-state/](../examples/agent-frameworks/project-vibe-master-state/) — pointer doc: [project-vibe-master-state.template.md](../examples/agent-frameworks/project-vibe-master-state.template.md)
+- **State template (in skill):** [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/) — optional generated data: [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/) — pointer doc: [project-vibe-master-state.template.md](../examples/agent-frameworks/project-vibe-master-state.template.md)
 
 **Subagents used:** explore, planner, debugger, verifier, optional security-auditor, optional mcp-docs-helper  
 **Skills invoked by reference:** `security-audit`, `code-review`, `deploy-checklist`; conceptually aligns with `agile-project-lifecycle-mcp`, `release-with-approval`, `tool-script-calling`, `bugfix-and-verify`  
@@ -309,7 +309,7 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 | **Agile lifecycle + MCP (advanced)** | `/agile-project-lifecycle-mcp` | explore, planner, verifier, optional mcp-docs-helper | Full agile lifecycle with MCP for live docs/APIs in discovery and dev (advanced) |
 | **Tools / shell / scripts (learning)** | **`/tool-script-calling`** | — | Shell demos, hook scripts, MCP `list_example_scripts` (project-docs) |
 | **Local file memory** | **`/local-file-memory`** | — | **One (or few) Markdown files** for decisions / open questions across chats; learn before project vibe master |
-| **Project vibe master (full stack)** | **`/project-vibe-master-workflow`** | explore, planner, debugger, verifier, optional security-auditor, optional mcp-docs-helper | Full stack + **split on-disk state** (`.cursor/project-vibe-master/`) to resume without one giant file |
+| **Project vibe master (full stack)** | **`/project-vibe-master-workflow`** | explore, planner, debugger, verifier, optional security-auditor, optional mcp-docs-helper | Full stack + **split on-disk state** (template in skill `initial-state/` → `.cursor/project-vibe-master/`; optional practice artifacts in skill `data/`) |
 
 ---
 
@@ -328,6 +328,6 @@ Combine with release-with-approval or security-review so MCP usage is logged or 
 
 - **Local file memory** — **Skill** `/local-file-memory` (`.cursor/skills/local-file-memory/SKILL.md`), **write-up** [local-file-memory.md](../examples/agent-frameworks/local-file-memory.md), **template** [local-file-memory-template/](../examples/agent-frameworks/local-file-memory-template/). Read/update a Markdown memory file across Agent chats (lightweight persistence). Do **§10** before project vibe master.
 
-- **Project vibe master (full stack)** — **Skill** `/project-vibe-master-workflow` (`.cursor/skills/project-vibe-master-workflow/SKILL.md`), **reference** `reference.md`, **write-up** [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md), **state folder** [project-vibe-master-state/](../examples/agent-frameworks/project-vibe-master-state/). Orchestrates rules, scripts, MCP, hooks, subagents, HITL, and review/deploy skills; **persists progress** under `.cursor/project-vibe-master/` (split Markdown files) for rerun/resume (advanced).
+- **Project vibe master (full stack)** — **Skill** `/project-vibe-master-workflow` (`.cursor/skills/project-vibe-master-workflow/SKILL.md`), **reference** `reference.md`, **write-up** [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md), **state template** [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/), **generated data dir** [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/). Orchestrates rules, scripts, MCP, hooks, subagents, HITL, and review/deploy skills; **persists progress** under `.cursor/project-vibe-master/` (split Markdown files) for rerun/resume (advanced).
 
 See [ADVANCED-USAGE.md](ADVANCED-USAGE.md) for orchestrator patterns and [QUICK-REFERENCE.md](QUICK-REFERENCE.md) for paths and syntax.

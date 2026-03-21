@@ -21,8 +21,9 @@ This folder documents **agent frameworks**: repeatable workflows that combine su
 | **[local-file-memory.md](local-file-memory.md)** | **Persisted context in Markdown** (read/update across chats) | **`/local-file-memory`** |
 | **[local-file-memory-template/](local-file-memory-template/)** | Starter `MEMORY.md` → copy e.g. to `.cursor/agent-memory/` | *(used by `/local-file-memory`)* |
 | **[project-vibe-master-workflow.md](project-vibe-master-workflow.md)** | **Full stack: rules + scripts + MCP + hooks + subagents + HITL + review/deploy + on-disk state (advanced)** | **`/project-vibe-master-workflow`** |
-| **[project-vibe-master-state/](project-vibe-master-state/)** | **Split state templates** (`meta`, `progress`, `gates`, `slices/`, …) → copy to `.cursor/project-vibe-master/` | *(used by `/project-vibe-master-workflow`)* |
-| **[project-vibe-master-state.template.md](project-vibe-master-state.template.md)** | Pointer to the state folder (legacy one-file link) | — |
+| **[`.cursor/skills/project-vibe-master-workflow/initial-state/`](../../.cursor/skills/project-vibe-master-workflow/initial-state/)** | **Split state templates** (`meta`, `progress`, `gates`, `slices/`, …) → copy to `.cursor/project-vibe-master/` | *(bundled in `/project-vibe-master-workflow` skill)* |
+| **[`.cursor/skills/project-vibe-master-workflow/data/`](../../.cursor/skills/project-vibe-master-workflow/data/)** | Optional **generated** practice artifacts (not resume state) | *(same skill)* |
+| **[project-vibe-master-state.template.md](project-vibe-master-state.template.md)** | Pointer to `initial-state/` + `data/` (legacy one-file link) | — |
 
 **Real business use cases:** [release-with-approval.md](release-with-approval.md) (single approval gate). [idea-to-completion.md](idea-to-completion.md) (plan gate + implement-verify loop). [agile-project-lifecycle.md](agile-project-lifecycle.md) — **project-level** full agile lifecycle: requirements → develop → **unit → integration → e2e** tests → **feedback loop** with HITL until completion (Replit-style).
 
@@ -32,6 +33,6 @@ This folder documents **agent frameworks**: repeatable workflows that combine su
 
 **Local file memory:** [local-file-memory.md](local-file-memory.md) — lightweight Markdown “memory” (decisions, open questions); do this **before** the full master workflow. Template: [local-file-memory-template/](local-file-memory-template/).
 
-**Master orchestration (advanced):** [project-vibe-master-workflow.md](project-vibe-master-workflow.md) — single narrative combining agile+MCP patterns, shell demos, optional hooks, all major subagents, release-style HITL, and **split** on-disk state (builds on the same persistence idea as local file memory).
+**Master orchestration (advanced):** [project-vibe-master-workflow.md](project-vibe-master-workflow.md) — single narrative combining agile+MCP patterns, shell demos, optional hooks, all major subagents, release-style HITL, and **split** on-disk state: template in [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../../.cursor/skills/project-vibe-master-workflow/initial-state/), optional generated files in [`data/`](../../.cursor/skills/project-vibe-master-workflow/data/) (builds on the same persistence idea as local file memory).
 
 Full overview and customization: [docs/AGENT-FRAMEWORK-EXAMPLES.md](../../docs/AGENT-FRAMEWORK-EXAMPLES.md).

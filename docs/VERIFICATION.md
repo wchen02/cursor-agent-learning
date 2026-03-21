@@ -222,6 +222,14 @@ Run these in a new Agent chat to verify core functionality:
 
 **Reference:** [EXERCISES.md](EXERCISES.md) § 19, [examples/agent-frameworks/local-file-memory.md](../examples/agent-frameworks/local-file-memory.md).
 
+#### Test 8: Project vibe master workflow (optional)
+
+1. Copy **`.cursor/skills/project-vibe-master-workflow/initial-state/`** to **`.cursor/project-vibe-master/`** (same layout: `meta.md`, `progress.md`, `gates.md`, `slices/`, …).
+2. Type **`/project-vibe-master-workflow`** with a **tiny** scope (e.g. “Exercise 20 smoke test: one slice, stop at Gate 1”).
+3. **Verify:** The agent reads state in **`.cursor/project-vibe-master/`**, updates the narrowest file(s), and stops at a human gate as described in [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md). (Optional) Confirm practice exports can go under **`.cursor/skills/project-vibe-master-workflow/data/`** without touching `initial-state/`.
+
+**Reference:** [EXERCISES.md](EXERCISES.md) § 20, [examples/agent-frameworks/project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md).
+
 ---
 
 ## Full Exercise Verification
@@ -243,7 +251,7 @@ Use the **Self-check checklist** in [EXERCISES.md](EXERCISES.md) § "Self-check 
 - [ ] Configure MCP, run `/mcp-docs-and-implement`.
 - [ ] Run `/tool-script-calling` and exercise 18.
 - [ ] Run exercise 19 (`/local-file-memory`) and confirm a new chat reads `.cursor/agent-memory/MEMORY.md`.
-- [ ] Run exercise 20 (`/project-vibe-master-workflow`).
+- [ ] Run exercise 20 (`/project-vibe-master-workflow` + state under `.cursor/project-vibe-master/` from skill `initial-state/`).
 
 ---
 
@@ -298,6 +306,7 @@ Frameworks:
 [ ] Research plan implement (research first)
 [ ] Security audit (structured report)
 [ ] (Optional) Local file memory (`/local-file-memory`, exercise 19)
+[ ] (Optional) Project vibe master (`/project-vibe-master-workflow`, exercise 20)
 
 AGENTS.md:
 [ ] Edit AGENTS.md → agent behavior changes

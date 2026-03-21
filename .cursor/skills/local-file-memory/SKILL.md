@@ -22,4 +22,4 @@ Teach and apply the **local file** pattern for agent memory: read before work, u
 ## Reference
 
 - Full write-up: [examples/agent-frameworks/local-file-memory.md](../../../examples/agent-frameworks/local-file-memory.md)
-- Heavyweight variant (split state + workflow): [project-vibe-master-workflow.md](../../../examples/agent-frameworks/project-vibe-master-workflow.md)
+- Heavyweight variant (split state + workflow): [project-vibe-master-workflow.md](../../../examples/agent-frameworks/project-vibe-master-workflow.md); template [initial-state/](../project-vibe-master-workflow/initial-state/), generated practice files [data/](../project-vibe-master-workflow/data/)

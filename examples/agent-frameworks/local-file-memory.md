@@ -45,7 +45,7 @@
 |----------|----------------|
 | **One `MEMORY.md`** | Small projects; fastest to start |
 | **Several files** (e.g. `decisions.md`, `glossary.md`) | Larger teams; less merge conflict |
-| **Full split state** (`meta.md`, `progress.md`, `slices/`, …) | Long-running product work — see [project-vibe-master-workflow.md](project-vibe-master-workflow.md) and [project-vibe-master-state/](project-vibe-master-state/) |
+| **Full split state** (`meta.md`, `progress.md`, `slices/`, …) | Long-running product work — see [project-vibe-master-workflow.md](project-vibe-master-workflow.md) and [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../../.cursor/skills/project-vibe-master-workflow/initial-state/) |
 
 Local file memory is the **lightweight** end of that spectrum; project vibe master is the **structured workflow + split state** end.
 
@@ -63,4 +63,4 @@ Local file memory is the **lightweight** end of that spectrum; project vibe mast
 
 **Entry point:** **`/local-file-memory`**  
 **Template:** [local-file-memory-template/MEMORY.md](local-file-memory-template/MEMORY.md)  
-**Related:** [project-vibe-master-workflow.md](project-vibe-master-workflow.md) (orchestrated workflow + `.cursor/project-vibe-master/`), [ADVANCED-USAGE.md](../../docs/ADVANCED-USAGE.md) (progressive disclosure, nested AGENTS.md)
+**Related:** [project-vibe-master-workflow.md](project-vibe-master-workflow.md) (orchestrated workflow + `.cursor/project-vibe-master/`; template in skill `initial-state/`, optional practice artifacts in skill `data/`), [ADVANCED-USAGE.md](../../docs/ADVANCED-USAGE.md) (progressive disclosure, nested AGENTS.md)

@@ -182,7 +182,7 @@ Hands-on exercises to reinforce rules, skills, subagents, AGENTS.md, hooks, and 
 
 **Verify:** For frameworks with HITL gates (`/idea-to-completion`, `/release-with-approval`, `/agile-project-lifecycle`), you see explicit gates where the agent stops and waits for your reply. Frameworks without gates (`/feature-development`, `/bugfix-and-verify`) run plan → implement → verify continuously.
 
-**Hint:** Keep the first run small (one file, one function) so you focus on the flow, not the code size. For **research** and **security** frameworks, use exercises 13–14. For **MCP** workflows, use exercises 15–17 after configuring MCP ([AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §8). For **shell vs MCP discovery**, use exercise **18**. For **Markdown memory across chats** (one file, decisions + open questions), use exercise **19** ([local-file-memory.md](../examples/agent-frameworks/local-file-memory.md)). For the **full combined narrative** (rules, scripts, MCP, hooks, subagents, HITL, review/deploy) with **split on-disk state**, use exercise **20** ([AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11).
+**Hint:** Keep the first run small (one file, one function) so you focus on the flow, not the code size. For **research** and **security** frameworks, use exercises 13–14. For **MCP** workflows, use exercises 15–17 after configuring MCP ([AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §8). For **shell vs MCP discovery**, use exercise **18**. For **Markdown memory across chats** (one file, decisions + open questions), use exercise **19** ([local-file-memory.md](../examples/agent-frameworks/local-file-memory.md)). For the **full combined narrative** (rules, scripts, MCP, hooks, subagents, HITL, review/deploy) with **split on-disk state** (template: `.cursor/skills/project-vibe-master-workflow/initial-state/` → `.cursor/project-vibe-master/`), use exercise **20** ([AGENT-FRAMEWORK-EXAMPLES.md](AGENT-FRAMEWORK-EXAMPLES.md) §11).
 
 ---
 
@@ -332,7 +332,7 @@ Hands-on exercises to reinforce rules, skills, subagents, AGENTS.md, hooks, and 
 
 **Steps:**
 1. Read [project-vibe-master-workflow.md](../examples/agent-frameworks/project-vibe-master-workflow.md) and the skill `.cursor/skills/project-vibe-master-workflow/SKILL.md`.
-2. Copy the template tree [project-vibe-master-state/](../examples/agent-frameworks/project-vibe-master-state/) into **`.cursor/project-vibe-master/`** (per the skill—split files: `meta.md`, `progress.md`, `gates.md`, `slices/`, etc.).
+2. Copy the template tree [`.cursor/skills/project-vibe-master-workflow/initial-state/`](../.cursor/skills/project-vibe-master-workflow/initial-state/) into **`.cursor/project-vibe-master/`** (per the skill—split files: `meta.md`, `progress.md`, `gates.md`, `slices/`, etc.). Optional generated practice files go in [`.cursor/skills/project-vibe-master-workflow/data/`](../.cursor/skills/project-vibe-master-workflow/data/).
 3. In Agent chat, type **`/project-vibe-master-workflow`** with a **very small** idea (one slice, one gate cycle) so you see how the agent reads/updates state files and stops at human gates.
 4. (Optional) Skim `.cursor/skills/project-vibe-master-workflow/reference.md` for the technique map.
 
